@@ -364,6 +364,41 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
+  "name_ar": "لوكاسين",
+  "name_en": "LOCASEN OINT. 10 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/locasen-10g-oint-7475.jpg",
+  "source_url": "https://egyptdwa.com/m/7475",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "لودوز 10/",
+  "name_en": "LODOZ 10/6.25 MG 30 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/lodoz-2-5-6-25mg-30-tabs-7487.jpg",
+  "source_url": "https://egyptdwa.com/m/7487",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "لوراتان /",
+  "name_en": "LORATAN 5MG/5ML SYRUP 100ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/loratan-syrup-100-ml-7530.jpg",
+  "source_url": "https://egyptdwa.com/m/7530",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ليناميني",
+  "name_en": "LYNAMINE 20 MG 20 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/lynamine-20-mg-20-tab-7624.jpg",
+  "source_url": "https://egyptdwa.com/m/7624",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "مالاري",
+  "name_en": "MALARI 60MG TAB",
+  "img": "https://egyptdwa.com/uploads/drugs/malari-60-mg-5-tab-7695.jpg",
+  "source_url": "https://egyptdwa.com/m/7695",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
   "name_ar": "هيغسيف",
   "name_en": "HIGHCEF 250MG 10 TAB.",
   "img": "https://egyptdwa.com/uploads/drugs/highcef-250-mg-10-tab-6145.jpg",
@@ -781,6 +816,125 @@
   "name_en": "ERASTAPEX CO 5/20MG 30 F.C. TABS.",
   "img": "https://egyptdwa.com/uploads/drugs/erastapex-co-5-20mg-30-f-c-tabs-4330.jpg",
   "source_url": "https://egyptdwa.com/m/4330",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ماستير كوغ",
+  "name_en": "MASTER COUGH SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/master-cough-120-ml-syrup-7766.jpg",
+  "source_url": "https://egyptdwa.com/m/7766",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ماكسا-فلوكس",
+  "name_en": "MAXA-FLOX 400MG 10 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/maxa-flox-400mg-f-c-tab-7786.jpg",
+  "source_url": "https://egyptdwa.com/m/7786",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميديا",
+  "name_en": "MEDIA CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/media-50g-cream-7839.jpg",
+  "source_url": "https://egyptdwa.com/m/7839",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميمكوسيتين 5% إار",
+  "name_en": "MEMCOCETIN 5% EAR DROPS 10 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/memcocetin-10ml-ear-drops-7921.jpg",
+  "source_url": "https://egyptdwa.com/m/7921",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميبادرين",
+  "name_en": "MEPADRIN 1000MG VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/mepadrin-1000mg-1-vial-7993.jpg",
+  "source_url": "https://egyptdwa.com/m/7993",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميبادرين",
+  "name_en": "MEPADRIN 250MG VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/mepadrin-250mg-1-vial-7996.jpg",
+  "source_url": "https://egyptdwa.com/m/7996",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميتاز 0.1%",
+  "name_en": "METAZ 0.1% OINT. 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/metaz-30gm-oint-8076.jpg",
+  "source_url": "https://egyptdwa.com/m/8076",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميكونول 2%",
+  "name_en": "MICONOL 2% CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/miconol-2-15-gm-cream-8144.jpg",
+  "source_url": "https://egyptdwa.com/m/8144",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميكورت",
+  "name_en": "MICORT 10 MG 10 TABS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/micort-10mg-10-tab-8146.jpg",
+  "source_url": "https://egyptdwa.com/m/8146",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميفينيكول",
+  "name_en": "MIPHENICOL 125 MG SUSP. 60ML",
+  "img": "https://egyptdwa.com/uploads/drugs/miphenicol-125ml-susp-60ml-8229.jpg",
+  "source_url": "https://egyptdwa.com/m/8229",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميكسديرم",
+  "name_en": "MIXDERM CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/mixderm-15g-cream-8247.jpg",
+  "source_url": "https://egyptdwa.com/m/8247",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ميكسوستيريدي",
+  "name_en": "MIXOSTERIDE 5 MG 14 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/mixosteride-5-mg-14-tab-8248.jpg",
+  "source_url": "https://egyptdwa.com/m/8248",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "موبيك 6 سوبب",
+  "name_en": "MOBIC 15MG 6 SUPP.",
+  "img": "https://egyptdwa.com/uploads/drugs/mobic-15mg-6-supp-8257.jpg",
+  "source_url": "https://egyptdwa.com/m/8257",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "مونوماك ديبوت",
+  "name_en": "MONOMAK DEPOT 100MG 10 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/monomak-depot-100mg-10-tab-8299.jpg",
+  "source_url": "https://egyptdwa.com/m/8299",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "موتيبريد",
+  "name_en": "MOTIPRID 10MG 10 TAB. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/motiprid-10-mg-10-tab-8358.jpg",
+  "source_url": "https://egyptdwa.com/m/8358",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "موكسينيل",
+  "name_en": "MOXYNIL 250MG VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/moxynil-250mg-1-vial-8384.jpg",
+  "source_url": "https://egyptdwa.com/m/8384",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "موكوسولفان /",
+  "name_en": "MUCOSOLVAN 15MG/5ML SYRUP 100ML",
+  "img": "https://egyptdwa.com/uploads/drugs/mucosolvan-100ml-syrup-8416.jpg",
+  "source_url": "https://egyptdwa.com/m/8416",
   "reason": "visual_reject_wrong_pack"
  },
  {
