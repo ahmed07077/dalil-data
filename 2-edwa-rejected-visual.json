@@ -1645,6 +1645,111 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
+  "name_ar": "كوغ زيرو",
+  "name_en": "COUGH ZERO SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/cough-zero-syrup-120-ml-16855.jpg",
+  "source_url": "https://egyptdwa.com/m/16855",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوغبينت",
+  "name_en": "COUGHPENT SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/coughpent-syrup-120-ml-16856.jpg",
+  "source_url": "https://egyptdwa.com/m/16856",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كو-فالسارتان 80/",
+  "name_en": "CO-VALSARTAN 80/12.5MG 14 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/co-valsartan-160-12-5mg-14-f-c-tab-16860.jpg",
+  "source_url": "https://egyptdwa.com/m/16860",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوزار",
+  "name_en": "COZAAR 100MG 14 F.C. TAB",
+  "img": "https://egyptdwa.com/uploads/drugs/cozaar-100mg-14-f-c-tab-16884.jpg",
+  "source_url": "https://egyptdwa.com/m/16884",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كريدو كاري",
+  "name_en": "CREDO CARE SHAMPOO 250 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/credo-care-shampoo-250-ml-16895.jpg",
+  "source_url": "https://egyptdwa.com/m/16895",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كريدو كاري سون سكرين سبف50+",
+  "name_en": "CREDO CARE SUN SCREEN SPF50+ LOTION 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/credo-care-sun-screen-spf50-lotion-120-ml-16896.jpg",
+  "source_url": "https://egyptdwa.com/m/16896",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كريسوتيل 6 فاج. سوبب",
+  "name_en": "CRISOTYL 90MG 6 VAG. SUPP.",
+  "img": "https://egyptdwa.com/uploads/drugs/crisotyl-90mg-6-vag-supp-16911.jpg",
+  "source_url": "https://egyptdwa.com/m/16911",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كرونوميسوني 0.1%",
+  "name_en": "CRONOMESONE 0.1% CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/cronomesone-0-1-cream-15-gm-16914.jpg",
+  "source_url": "https://egyptdwa.com/m/16914",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كروتاميتيكس / توب",
+  "name_en": "CROTAMITEX 10GM/100GM TOP. CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/crotamitex-10gm-100gm-top-cream-30-gm-16918.jpg",
+  "source_url": "https://egyptdwa.com/m/16918",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كريبتوبير",
+  "name_en": "CRYPTOPER 500MG 30 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/cryptoper-500mg-30-f-c-tab-16925.jpg",
+  "source_url": "https://egyptdwa.com/m/16925",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كريبتوسيبت",
+  "name_en": "CRYPTOSEPT 500MG 12 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/cryptosept-500mg-12-f-c-tab-16926.jpg",
+  "source_url": "https://egyptdwa.com/m/16926",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كورا زونا",
+  "name_en": "CURA ZONA EMULSION 200 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/cura-zona-emulsion-200-ml-16935.jpg",
+  "source_url": "https://egyptdwa.com/m/16935",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوراديك",
+  "name_en": "CURADIC CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/curadic-cream-15-gm-16936.jpg",
+  "source_url": "https://egyptdwa.com/m/16936",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كورافلوكس 125/",
+  "name_en": "CURAFLUX 125/125 MG 12 CAPS.",
+  "img": "https://egyptdwa.com/assets/img/drug.svg",
+  "source_url": "https://egyptdwa.com/m/16939",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كورافلوكس 250/",
+  "name_en": "CURAFLUX 250/250 MG 16 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/curaflux-250-250-mg-16-caps-16940.jpg",
+  "source_url": "https://egyptdwa.com/m/16940",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
   "name_ar": "بالميكس",
   "name_en": "BALMEX CREAM 50 GM",
   "img": "https://egyptdwa.com/uploads/drugs/balmex-cream-50-gm-14894.jpg",
@@ -2013,6 +2118,97 @@
   "name_en": "CARIBO 500MG 50 CHEW. TABS.",
   "img": "https://egyptdwa.com/uploads/drugs/caribo-500mg-50-chew-tabs-15883.jpg",
   "source_url": "https://egyptdwa.com/m/15883",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كورابيرجيكس",
+  "name_en": "CURAPERGIX 75 MG 20 CAPS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/curapergix-75-mg-20-caps-16949.jpg",
+  "source_url": "https://egyptdwa.com/m/16949",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كورازولي-ه",
+  "name_en": "CURAZOLE-H SHAMPOO 60 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/curazole-h-shampoo-60-ml-16952.jpg",
+  "source_url": "https://egyptdwa.com/m/16952",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوروسورف /مل إنتراتراتشيال",
+  "name_en": "CUROSURF 80MG/ML INTRATRACHEAL SUSP. 1.5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/curosurf-80mg-ml-intratracheal-susp-1-5-ml-16961.jpg",
+  "source_url": "https://egyptdwa.com/m/16961",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوت دوون",
+  "name_en": "CUT DOWN 120 MG 20 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/cut-down-120-mg-20-caps-16965.jpg",
+  "source_url": "https://egyptdwa.com/m/16965",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوتاسوني 0.05%",
+  "name_en": "CUTASONE 0.05% CREAM 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/cutasone-0-05-cream-20-gm-16967.jpg",
+  "source_url": "https://egyptdwa.com/m/16967",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوتي-كاري أنتي-داندروفف",
+  "name_en": "CUTI-CARE ANTI-DANDRUFF SHAMPOO 150 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/cuti-care-anti-dandruff-shampoo-150-ml-16976.jpg",
+  "source_url": "https://egyptdwa.com/m/16976",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ك-فيتون 24",
+  "name_en": "C-VITON 500 MG 24*10 TAB",
+  "img": "https://egyptdwa.com/uploads/drugs/c-viton-500-mg-24-10-tab-16984.jpg",
+  "source_url": "https://egyptdwa.com/m/16984",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "سيكلوفليكس",
+  "name_en": "CYCLOFLEX 5 MG 20 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/cycloflex-5-mg-20-f-c-tablets-16988.jpg",
+  "source_url": "https://egyptdwa.com/m/16988",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "سيكلوكسيميك",
+  "name_en": "CYCLOXEMIC 500 MG 30 F.C.TABS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/cycloxemic-500-mg-30-f-c-tabs-17001.jpg",
+  "source_url": "https://egyptdwa.com/m/17001",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دابيسيرفي",
+  "name_en": "DABISERVE 150MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/dabiserve-150mg-10-caps-17047.jpg",
+  "source_url": "https://egyptdwa.com/m/17047",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داكلافيروسيرل",
+  "name_en": "DACLAVIROCYRL 60 MG 28 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/daclavirocyrl-60-mg-28-f-c-tabs-17052.jpg",
+  "source_url": "https://egyptdwa.com/m/17052",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داكتو",
+  "name_en": "DACTO 100MG 10 SACHETS",
+  "img": "https://egyptdwa.com/uploads/drugs/dacto-100mg-10-sachets-17054.jpg",
+  "source_url": "https://egyptdwa.com/m/17054",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داجوانوفين",
+  "name_en": "DAJUANOFEN 200 MG 20 CAPS",
+  "img": "https://egyptdwa.com/uploads/drugs/dajuanofen-200-mg-20-caps-17062.jpg",
+  "source_url": "https://egyptdwa.com/m/17062",
   "reason": "visual_reject_wrong_pack"
  },
  {
@@ -4568,6 +4764,174 @@
   "name_en": "ACNORA CREAM 50 ML",
   "img": "https://egyptdwa.com/uploads/drugs/acnora-cream-50-ml-13381.jpg",
   "source_url": "https://egyptdwa.com/m/13381",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داليفينت",
+  "name_en": "DALIVENT 0.5 MG 10 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/dalivent-0-5-mg-10-f-c-tabs-17077.jpg",
+  "source_url": "https://egyptdwa.com/m/17077",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داليزوس كسل",
+  "name_en": "DALIZOS XL 4 MG 7 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/dalizos-xl-4-mg-7-tabs-17078.jpg",
+  "source_url": "https://egyptdwa.com/m/17078",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دانا وهيتينينج",
+  "name_en": "DANA WHITENING CREAM 40 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/dana-whitening-cream-40-gm-17081.jpg",
+  "source_url": "https://egyptdwa.com/m/17081",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داند أوفف هاير",
+  "name_en": "DAND OFF HAIR CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/dand-off-hair-cream-50-gm-17083.jpg",
+  "source_url": "https://egyptdwa.com/m/17083",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داند راست أنتي-داندروفف",
+  "name_en": "DAND RAST ANTI-DANDRUFF SHAMPOO 125 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/dand-rast-anti-dandruff-shampoo-125-gm-17084.jpg",
+  "source_url": "https://egyptdwa.com/m/17084",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دانديل هاير",
+  "name_en": "DANDEL HAIR CREAM 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/dandel-hair-cream-100-gm-17085.jpg",
+  "source_url": "https://egyptdwa.com/m/17085",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دانول",
+  "name_en": "DANOL 200MG 60 CAPS.(N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/danol-200mg-60-caps-17094.jpg",
+  "source_url": "https://egyptdwa.com/m/17094",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دانتروني",
+  "name_en": "DANTRONE 25 MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/dantrone-25-mg-10-caps-17102.jpg",
+  "source_url": "https://egyptdwa.com/m/17102",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دابافيلداكتين بلوس 5/",
+  "name_en": "DAPAVELDACTIN PLUS 5/1000 MG 28 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/dapaveldactin-plus-5-1000-mg-7-f-c-tabs-n-a-yet-17107.jpg",
+  "source_url": "https://egyptdwa.com/m/17107",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داريكونت 10 إكست. ريل",
+  "name_en": "DARICONT 7.5 MG 10 EXT. REL. F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/daricont-7-5-mg-10-ext-rel-f-c-tab-17115.jpg",
+  "source_url": "https://egyptdwa.com/m/17115",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داريفيناسين-ساب 10 إكستينديد ريلياسي",
+  "name_en": "DARIFENACIN-SAB 7.5 MG 10 EXTENDED RELEASE F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/darifenacin-sab-7-5-mg-10-extended-release-f-c-tab-17116.jpg",
+  "source_url": "https://egyptdwa.com/m/17116",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دارسي",
+  "name_en": "DARSI SHAMPOO 250 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/darsi-shampoo-250-ml-17117.jpg",
+  "source_url": "https://egyptdwa.com/m/17117",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داروباكس",
+  "name_en": "DARUPAX 10 MG 10 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/darupax-10-mg-10-f-c-tabs-17118.jpg",
+  "source_url": "https://egyptdwa.com/m/17118",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دافيكين 10 إنتيريك كواتيد",
+  "name_en": "DAVIKEN 200MG 10 ENTERIC COATED TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/daviken-200mg-10-enteric-coated-tab-17125.jpg",
+  "source_url": "https://egyptdwa.com/m/17125",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "دافيكين سر",
+  "name_en": "DAVIKEN 500MG SR 30 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/daviken-500mg-sr-30-f-c-tab-17129.jpg",
+  "source_url": "https://egyptdwa.com/m/17129",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "داكساس",
+  "name_en": "DAXAS 500 MCG 10 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/daxas-500-mcg-10-tabs-17132.jpg",
+  "source_url": "https://egyptdwa.com/m/17132",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "د-كلار 10 أوراللي ديسينتيجيراتينج",
+  "name_en": "D-CLAR 5 MG 10 ORALLY DISINTEGERATING TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/d-clar-5-mg-10-orally-disintegerating-tablets-17138.jpg",
+  "source_url": "https://egyptdwa.com/m/17138",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ديباكوليف",
+  "name_en": "DEBACOLEV 500 MG 10 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/debacolev-500-mg-10-f-c-tabs-17139.jpg",
+  "source_url": "https://egyptdwa.com/m/17139",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ديباكوزولين /",
+  "name_en": "DEBACOZOLIN 100MG/5ML 120ML SUSP. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/debacozolin-100mg-5ml-120ml-susp-17141.jpg",
+  "source_url": "https://egyptdwa.com/m/17141",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ديباكوزولين",
+  "name_en": "DEBACOZOLIN 600MG 10 F.C. TAB. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/debacozolin-600mg-10-f-c-tab-17142.jpg",
+  "source_url": "https://egyptdwa.com/m/17142",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ديبيدوني أنتيسيبتيك . 10% 4 ليتري",
+  "name_en": "DEBEDONE ANTISEPTIC SOL. 10% 4 LITRE (NET PRICE)",
+  "img": "https://egyptdwa.com/uploads/drugs/debedone-antiseptic-sol-10-4-litre-net-price-17143.jpg",
+  "source_url": "https://egyptdwa.com/m/17143",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ديبيستا",
+  "name_en": "DEBISTA 60MG 14 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/debista-60mg-14-f-c-tab-17146.jpg",
+  "source_url": "https://egyptdwa.com/m/17146",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ديبوكايني هكل 2%",
+  "name_en": "DEBOCAINE HCL 2% 50ML VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/debocaine-hcl-2-50ml-vial-17147.jpg",
+  "source_url": "https://egyptdwa.com/m/17147",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ديكادورابولين /مل",
+  "name_en": "DECADURABOLIN 25MG/ML AMP. (CANCELLED)",
+  "img": "https://egyptdwa.com/uploads/drugs/decadurabolin-25mg-ml-amp-cancelled-17150.jpg",
+  "source_url": "https://egyptdwa.com/m/17150",
   "reason": "visual_reject_wrong_pack"
  },
  {
