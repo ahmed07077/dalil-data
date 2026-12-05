@@ -1099,6 +1099,104 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
+  "name_ar": "ألزاجلوب 10 سكوريد",
+  "name_en": "ALZAGLOB 10MG 10 SCORED F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/alzaglob-10mg-10-scored-f-c-tab-13871.jpg",
+  "source_url": "https://egyptdwa.com/m/13871",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألزيمير",
+  "name_en": "ALZIMER 10MG 10 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/alzimer-10mg-10-f-c-tab-13876.jpg",
+  "source_url": "https://egyptdwa.com/m/13876",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أميتيك / . ./",
+  "name_en": "AMETIC 10MG/2ML 3 AMP. FOR I.M./I.V. INJ.",
+  "img": "https://egyptdwa.com/uploads/drugs/ametic-10mg-2ml-3-amp-for-i-m-i-v-inj-13904.jpg",
+  "source_url": "https://egyptdwa.com/m/13904",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أميكابيوتيك /",
+  "name_en": "AMIKABIOTIC 100MG/2ML 3 AMPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/amikabiotic-500mg-2ml-3-amp-13912.jpg",
+  "source_url": "https://egyptdwa.com/m/13912",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أملوبينزامير 10/",
+  "name_en": "AMLOBENZAMIR 10/20MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/amlobenzamir-10-20mg-10-caps-13957.jpg",
+  "source_url": "https://egyptdwa.com/m/13957",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أملوبينزامير 5/",
+  "name_en": "AMLOBENZAMIR 5/20MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/amlobenzamir-10-20mg-10-caps-13957.jpg",
+  "source_url": "https://egyptdwa.com/m/13957",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أملوبينزامير 2.5/",
+  "name_en": "AMLOBENZAMIR 2.5/10MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/amlobenzamir-5-10mg-10-caps-13959.jpg",
+  "source_url": "https://egyptdwa.com/m/13959",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أملوسازيدي 5/12.5/",
+  "name_en": "AMLOSAZIDE 5/12.5/40 MG 30 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/amlosazide-10-25-40-mg-10-f-c-tabs-13963.jpg",
+  "source_url": "https://egyptdwa.com/m/13963",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أموسيريبرال بلوس 20/",
+  "name_en": "AMOCEREBRAL PLUS 20/40 MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/amocerebral-plus-20-40-mg-30-tabs-13978.jpg",
+  "source_url": "https://egyptdwa.com/m/13978",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أموكلاوين",
+  "name_en": "AMOCLAWIN 1 GM 7 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/amoclawin-1-gm-7-tab-13979.jpg",
+  "source_url": "https://egyptdwa.com/m/13979",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أموكومب",
+  "name_en": "AMOCOMB CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/amocomb-cream-15-gm-13983.jpg",
+  "source_url": "https://egyptdwa.com/m/13983",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أموفلوكس 125/",
+  "name_en": "AMOFLUX 125/125MG 12 CAPS.",
+  "img": "https://egyptdwa.com/assets/img/drug.svg",
+  "source_url": "https://egyptdwa.com/m/13986",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أموفلوكسين /",
+  "name_en": "AMOFLUXIN 1 GM VIAL I.M/I.V.",
+  "img": "https://egyptdwa.com/uploads/drugs/amofluxin-1-gm-vial-i-m-i-v-13990.jpg",
+  "source_url": "https://egyptdwa.com/m/13990",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أموفيت-ك 12 إفف",
+  "name_en": "AMOVIT-C 1 GM 12 EFF. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/amovit-c-1-gm-12-eff-tab-14009.jpg",
+  "source_url": "https://egyptdwa.com/m/14009",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
   "name_ar": "أليكوام أنتي-داندروفف",
   "name_en": "ALIQUAM ANTI-DANDRUFF SHAMPOO 200 ML",
   "img": "https://egyptdwa.com/uploads/drugs/aliquam-anti-dandruff-shampoo-200-ml-13734.jpg",
@@ -1320,6 +1418,111 @@
   "name_en": "WHITEX CREAM 50 GM",
   "img": "https://egyptdwa.com/uploads/drugs/whitex-cream-50-gm-12623.jpg",
   "source_url": "https://egyptdwa.com/m/12623",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أمريكارنيتيني",
+  "name_en": "AMRICARNITINE 300MG 20 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/amricarnitine-300mg-20-f-c-tab-14065.jpg",
+  "source_url": "https://egyptdwa.com/m/14065",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أمريفيلليني /",
+  "name_en": "AMRIPHYLLINE 0.05GM/5ML SYRUP 120ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/amriphylline-0-05gm-5ml-syrup-120ml-14069.jpg",
+  "source_url": "https://egyptdwa.com/m/14069",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أناهال 100% إنهالاتيون",
+  "name_en": "ANAHAL 100% INHALATION SOLUTION 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/anahal-100-inhalation-solution-100-ml-14093.jpg",
+  "source_url": "https://egyptdwa.com/m/14093",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أنابلاتي 20 سوجار كواتيد",
+  "name_en": "ANAPLATE 75MG 20 SUGAR COATED TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/anaplate-75mg-20-sugar-coated-tab-14102.jpg",
+  "source_url": "https://egyptdwa.com/m/14102",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أنابراميني س.ر",
+  "name_en": "ANAPRAMINE S.R. 75 MG 20 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/anapramine-s-r-75mg-20-f-c-tab-14105.jpg",
+  "source_url": "https://egyptdwa.com/m/14105",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أنكافاز 10/",
+  "name_en": "ANCAVAZ 10/10 MG 20 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/ancavaz-10-10-mg-20-tabs-14111.jpg",
+  "source_url": "https://egyptdwa.com/m/14111",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أنكافاز 5/",
+  "name_en": "ANCAVAZ 5/10 MG 20 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/ancavaz-10-10-mg-20-tabs-14111.jpg",
+  "source_url": "https://egyptdwa.com/m/14111",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أنديكويبيني 20 إكست. ريل",
+  "name_en": "ANDEQUEPINE 200MG 20 EXT. REL. F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/andequepine-200mg-20-ext-rel-f-c-tab-14114.jpg",
+  "source_url": "https://egyptdwa.com/m/14114",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أندوكاندوكسين 3",
+  "name_en": "ANDOCANDOXIN 200 MG 3 VAGINAL CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/andocandoxin-200-mg-3-vaginal-caps-14115.jpg",
+  "source_url": "https://egyptdwa.com/m/14115",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أندوكاندوكسين 1",
+  "name_en": "ANDOCANDOXIN 600 MG 1 VAGINAL CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/andocandoxin-600-mg-1-vaginal-caps-14116.jpg",
+  "source_url": "https://egyptdwa.com/m/14116",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أندوتشوليست",
+  "name_en": "ANDOCHOLEST 625 MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/andocholest-625mg-30-tablets-14117.jpg",
+  "source_url": "https://egyptdwa.com/m/14117",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أندوداكلاتا",
+  "name_en": "ANDODACLATA 60 MG 28 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/andodaclata-60-mg-28-f-c-tabs-14118.jpg",
+  "source_url": "https://egyptdwa.com/m/14118",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أندوفوريل",
+  "name_en": "ANDOFURYL 100 MG 30 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/andofuryl-100-mg-30-caps-14122.jpg",
+  "source_url": "https://egyptdwa.com/m/14122",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أندوهيباسوفير",
+  "name_en": "ANDOHEPASUVIR 400MG 28 TAB",
+  "img": "https://egyptdwa.com/uploads/drugs/andohepasuvir-400mg-28-tablets-14126.jpg",
+  "source_url": "https://egyptdwa.com/m/14126",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أندوميلاست",
+  "name_en": "ANDOMILAST 0.5 MG 20 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/andomilast-0-5-mg-20-tabs-14127.jpg",
+  "source_url": "https://egyptdwa.com/m/14127",
   "reason": "visual_reject_wrong_pack"
  },
  {
