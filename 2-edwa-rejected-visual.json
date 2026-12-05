@@ -19119,5 +19119,158 @@
   "src": "Chefaa (chefaa.com)",
   "reason": "visual_reject_wrong_pack",
   "reason_code": "wrong_pack"
+ },
+ {
+  "name_ar": "ستوبادول",
+  "name_en": "STOPADOL 500 MG 20 TABS.",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/Stopadol 500 mg  2_Ahmed Samir (2).png",
+  "source_url": "https://evapharma.com/science-medicine/products/stopadol-paracetamol-500-mg--435",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "different_product"
+ },
+ {
+  "name_ar": "فاليسيرنيكس كابليتس",
+  "name_en": "VALYSERNEX 1000MG 20 F.C. CAPLETS",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1727601191283.jpg",
+  "source_url": "https://evapharma.com/science-medicine/products/valysernex-500-mg-418",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "different_product"
+ },
+ {
+  "name_ar": "فاليسيرنيكس كابليتس",
+  "name_en": "VALYSERNEX 1000MG 20 F.C. CAPLETS",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1727600838251.jpg",
+  "source_url": "https://evapharma.com/science-medicine/products/valysernex-1000-mg-417",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "different_product"
+ },
+ {
+  "name_ar": "جينوفيل أدفانسي",
+  "name_en": "GENUPHIL ADVANCE 10 SACHETS",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1727597802653.jpg",
+  "source_url": "https://evapharma.com/science-medicine/products/genuphil-409",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "duplicate_image"
+ },
+ {
+  "name_ar": "لونجوكورت / 20 . . إنه",
+  "name_en": "LUNGOCORT 0.25 MG/2ML 20 SUSP. AMP. FOR INH.",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/Lungocort 0.5mg.png",
+  "source_url": "https://evapharma.com/science-medicine/products/lungocort-0-5mg-2-ml--363",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "wrong_size_or_strength"
+ },
+ {
+  "name_ar": "ليميتليسس مان مولتيجومميس 90 جومميس",
+  "name_en": "LIMITLESS MAN MULTIGUMMIES 90 GUMMIES",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1721124400637.png",
+  "source_url": "https://evapharma.com/science-medicine/products/limitless-man-multigummies-360",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "duplicate_image"
+ },
+ {
+  "name_ar": "سوبرول بلوس 5/",
+  "name_en": "SOPROL PLUS 5/12.5MG 20 F.C.TAB",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1720530913782.png",
+  "source_url": "https://evapharma.com/science-medicine/products/soprol-5-mg-350",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "different_product"
+ },
+ {
+  "name_ar": "لونجوتروبيوم / 20 أونيت دوسي نيبوليزير",
+  "name_en": "LUNGOTROPIUM 250MCG/1ML 20 UNIT DOSE VIAL NEBULIZER SOLN",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1720518728928.png",
+  "source_url": "https://evapharma.com/science-medicine/products/lungotropium-500-mcg-ml-347",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "wrong_size_or_strength"
+ },
+ {
+  "name_ar": "لونجوتروبيوم / 20 أونيت دوسي نيبوليزير",
+  "name_en": "LUNGOTROPIUM 250MCG/1ML 20 UNIT DOSE VIAL NEBULIZER SOLN",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1720518140276.png",
+  "source_url": "https://evapharma.com/science-medicine/products/lungotropium-250-mcg-ml-346",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "wrong_size_or_strength"
+ },
+ {
+  "name_ar": "مانوفيبيركايني 10%",
+  "name_en": "MANOVIPERCAINE 10% SPRAY 15 ML",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1720449273094.png",
+  "source_url": "https://evapharma.com/science-medicine/products/manovipercaine-329",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "different_product"
+ },
+ {
+  "name_ar": "دونازيبيني 14/",
+  "name_en": "DONAZEPINE 14/10 MG 20 CAPS.",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1720447675125.png",
+  "source_url": "https://evapharma.com/science-medicine/products/donazepine-327",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "duplicate_image"
+ },
+ {
+  "name_ar": "نوكليوبوفير فيلبا 400/100/",
+  "name_en": "NUCLEOBUVIR VELPA 400/100/100MG 28 TABLETS",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1720438822007.png",
+  "source_url": "https://evapharma.com/science-medicine/products/nucleobuvir-400-mg-310",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "different_product"
+ },
+ {
+  "name_ar": "فيريكتا",
+  "name_en": "VIRECTA 100 MG 12 F.C.TABS.",
+  "img": "https://evawebsite.blob.core.windows.net/strapi-v5/assets/imresizer-1720434556356.png",
+  "source_url": "https://evapharma.com/science-medicine/products/virecta-100-mg-304",
+  "src": "EVA Pharma (evapharma.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "different_product"
+ },
+ {
+  "name_ar": "كسيماسيف /",
+  "name_en": "XIMACEF 100 MG/5ML SUSP. 30ML",
+  "img": "https://sigma-pharm.com/wp-content/uploads/2026/08/ximacef-100-mg-5ml-oral-suspension-60-ml-1024x754.webp",
+  "source_url": "https://sigma-pharm.com/products/ximacef-100-mg-5ml-oral-suspension-60-ml/",
+  "src": "Sigma (sigma-pharm.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "duplicate_image"
+ },
+ {
+  "name_ar": "فوسيديك بلوس",
+  "name_en": "FUSIDIC PLUS TOPICAL CREAM 15GM",
+  "img": "https://sigma-pharm.com/wp-content/uploads/2026/08/fusidic-plus-cream-1024x833.webp",
+  "source_url": "https://sigma-pharm.com/products/fusidic-plus-cream/",
+  "src": "Sigma (sigma-pharm.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "different_product"
+ },
+ {
+  "name_ar": "أورسوجالل",
+  "name_en": "URSOGALL 300 MG 30 CAPS.",
+  "img": "https://sigma-pharm.com/wp-content/uploads/2026/08/ursogall-500-mg-tablet-1024x955.webp",
+  "source_url": "https://sigma-pharm.com/products/ursogall-500-mg-tablet/",
+  "src": "Sigma (sigma-pharm.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "wrong_size_or_strength"
+ },
+ {
+  "name_ar": "أسيلوك",
+  "name_en": "ACILOC 300MG 20 F.C. TABS. (CANCELLED)",
+  "img": "https://sigma-pharm.com/wp-content/uploads/2026/08/aciloc-f-20-mg-1024x766.webp",
+  "source_url": "https://sigma-pharm.com/products/aciloc-f-20-mg/",
+  "src": "Sigma (sigma-pharm.com)",
+  "reason": "visual_reject_wrong_pack",
+  "reason_code": "wrong_size_or_strength"
  }
 ]
