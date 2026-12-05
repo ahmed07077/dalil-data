@@ -12801,5 +12801,460 @@
   "img": "https://egyptdwa.com/uploads/drugs/oxurate-1mg-ml-syrup-120ml-24407.jpg",
   "source_url": "https://egyptdwa.com/m/24407",
   "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكسينورم /مل كونسينتراتي",
+  "name_en": "OXYNORM 10 MG/ML CONCENTRATE SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/oxynorm-10-mg-ml-concentrate-syrup-120-ml-24419.jpg",
+  "source_url": "https://egyptdwa.com/m/24419",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بايناواي 3%",
+  "name_en": "PAINAWAY 3% TOPICAL GEL 50 GM (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/painaway-3-topical-gel-50-gm-24454.jpg",
+  "source_url": "https://egyptdwa.com/m/24454",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "باكليتاكسفيل /",
+  "name_en": "PAKLITAXFIL 100MG/16.7ML VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/paklitaxfil-100mg-16-7ml-vial-24460.jpg",
+  "source_url": "https://egyptdwa.com/m/24460",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بالينويد 0.1%",
+  "name_en": "PALENOID 0.1% TOPICAL GEL 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/palenoid-0-1-topical-gel-30-gm-24463.jpg",
+  "source_url": "https://egyptdwa.com/m/24463",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "باليبير 7 إكستينديد ريلياسي",
+  "name_en": "PALIPER 3 MG 7 EXTENDED RELEASE F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/paliper-3-mg-7-extended-release-f-c-tabs-24464.jpg",
+  "source_url": "https://egyptdwa.com/m/24464",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بالم فريش ماسساجي",
+  "name_en": "PALM FRESH MASSAGE CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/palm-fresh-massage-cream-60-gm-24469.jpg",
+  "source_url": "https://egyptdwa.com/m/24469",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "باناكس ديارريكس / أورال",
+  "name_en": "PANAX DIARREX 200MG/5ML ORAL 120ML SUSP.",
+  "img": "https://egyptdwa.com/uploads/drugs/panax-diarrex-200mg-5ml-oral-susp-60-ml-24491.jpg",
+  "source_url": "https://egyptdwa.com/m/24491",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بانكورونيوم / 100",
+  "name_en": "PANCURONIUM 4MG/2ML 100 I.V. AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/pancuronium-4mg-2ml-100-i-v-amp-24495.jpg",
+  "source_url": "https://egyptdwa.com/m/24495",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بانوكسيل 5%",
+  "name_en": "PANOXYL 5% GEL 40 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/panoxyl-5-gel-40-gm-24503.jpg",
+  "source_url": "https://egyptdwa.com/m/24503",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بانثينول 2% هاير",
+  "name_en": "PANTHENOL 2% HAIR LOTION 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/panthenol-2-hair-lotion-190-ml-24516.jpg",
+  "source_url": "https://egyptdwa.com/m/24516",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بانتوميكس",
+  "name_en": "PANTOMIX TOPICAL CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/pantomix-topical-cream-50-gm-24541.jpg",
+  "source_url": "https://egyptdwa.com/m/24541",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بانتوبرازولي",
+  "name_en": "PANTOPRAZOLE 40 MG 14 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/pantoprazole-40mg-14-tab-24545.jpg",
+  "source_url": "https://egyptdwa.com/m/24545",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بابافيل",
+  "name_en": "PAPAPHYL CREAM 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/papaphyl-cream-20-gm-24548.jpg",
+  "source_url": "https://egyptdwa.com/m/24548",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "باراكالسيت",
+  "name_en": "PARACALCET 30 MG 10 F.C. TAB. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/paracalcet-30-mg-10-f-c-tab-24549.jpg",
+  "source_url": "https://egyptdwa.com/m/24549",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بارافيسينت 5/ 6 إفف. ساتشيتس",
+  "name_en": "PARAVESENT 5/500MG 6 EFF. SACHETS",
+  "img": "https://egyptdwa.com/uploads/drugs/paravesent-5-500mg-6-eff-sachets-24572.jpg",
+  "source_url": "https://egyptdwa.com/m/24572",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بارازاد",
+  "name_en": "PARAZAD TOPICAL GEL 40 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/parazad-topical-gel-40-gm-24574.jpg",
+  "source_url": "https://egyptdwa.com/m/24574",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "باركفلوزين",
+  "name_en": "PARKFLOZIN 100 MG 10 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/parkflozin-100-mg-10-f-c-tabs-24578.jpg",
+  "source_url": "https://egyptdwa.com/m/24578",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بارومينو",
+  "name_en": "PAROMINO CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/paromino-cream-30-gm-24591.jpg",
+  "source_url": "https://egyptdwa.com/m/24591",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "باروتين",
+  "name_en": "PAROTEEN CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/paroteen-cream-60-gm-24592.jpg",
+  "source_url": "https://egyptdwa.com/m/24592",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "باروكسيتيني كر",
+  "name_en": "PAROXETINE CR 25 MG  30 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/paroxetine-cr-25mg-30-f-c-tablets-24602.jpg",
+  "source_url": "https://egyptdwa.com/m/24602",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بايوت إموللينت",
+  "name_en": "PAYOT EMOLLIENT CREAM 50 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/payot-emollient-cream-50-ml-24613.jpg",
+  "source_url": "https://egyptdwa.com/m/24613",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيكواكنيل 1%",
+  "name_en": "PECOACNEL 1% CREAM 30 GM (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/pecoacnel-cream-30-gm-24619.jpg",
+  "source_url": "https://egyptdwa.com/m/24619",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيديا",
+  "name_en": "PEDIA TOPICAL LOTION 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/pedia-topical-lotion-120-ml-24622.jpg",
+  "source_url": "https://egyptdwa.com/m/24622",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيدوسيبت",
+  "name_en": "PEDOSEPT TOPICAL SPRAY 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/pedosept-topical-spray-100-ml-24630.jpg",
+  "source_url": "https://egyptdwa.com/m/24630",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيدرو وهيتينينج",
+  "name_en": "PEDRO WHITENING CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/pedro-whitening-cream-60-gm-24634.jpg",
+  "source_url": "https://egyptdwa.com/m/24634",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينكارد 20/",
+  "name_en": "PENCARD 20/10MG 10 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/pencard-20-10mg-10-f-c-tabs-24653.jpg",
+  "source_url": "https://egyptdwa.com/m/24653",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينسيكلوفير 1%",
+  "name_en": "PENCICLOVIR 1% TOPICAL CREAM 30 GM (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/penciclovir-1-topical-cream-30-gm-24654.jpg",
+  "source_url": "https://egyptdwa.com/m/24654",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينسيلليموكس 500/",
+  "name_en": "PENCILLIMOX 500/500 MG 20 F.C. TABS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/pencillimox-500-500-mg-20-f-c-tabs-24655.jpg",
+  "source_url": "https://egyptdwa.com/m/24655",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيندوليني كيدس هاير",
+  "name_en": "PENDULINE KIDS HAIR CREAM 150ML",
+  "img": "https://egyptdwa.com/uploads/drugs/penduline-kids-hair-cream-150ml-24658.jpg",
+  "source_url": "https://egyptdwa.com/m/24658",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتابيكسا",
+  "name_en": "PENTABIXA 10 MG 30 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/pentabixa-10-mg-30-f-c-tabs-24668.jpg",
+  "source_url": "https://egyptdwa.com/m/24668",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتابورن 0.25% توب",
+  "name_en": "PENTABURN 0.25% TOP. OINT. 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/pentaburn-0-25-top-oint-15-gm-24669.jpg",
+  "source_url": "https://egyptdwa.com/m/24669",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتاديابير 20%",
+  "name_en": "PENTADIAPER 20% TOPICAL CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/pentadiaper-20-topical-cream-30-gm-24671.jpg",
+  "source_url": "https://egyptdwa.com/m/24671",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتاليبسي",
+  "name_en": "PENTALIPSY 100 MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/pentalipsy-100-mg-10-caps-24678.jpg",
+  "source_url": "https://egyptdwa.com/m/24678",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتالمين",
+  "name_en": "PENTALMIN 100MG 6 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/pentalmin-100mg-6-tab-24681.jpg",
+  "source_url": "https://egyptdwa.com/m/24681",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتالمين /",
+  "name_en": "PENTALMIN 100MG/5ML SUSP. 30 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/pentalmin-100mg-5ml-susp-30-ml-24682.jpg",
+  "source_url": "https://egyptdwa.com/m/24682",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتوليجيك 1% إيي 30 سدو",
+  "name_en": "PENTOLEGIC 1% EYE DROPS 30*0.5 ML SDU",
+  "img": "https://egyptdwa.com/uploads/drugs/pentolegic-1-eye-drops-30-0-5-ml-sdu-24696.jpg",
+  "source_url": "https://egyptdwa.com/m/24696",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتوكس سر",
+  "name_en": "PENTOX 400MG SR 10 F.C.TAB",
+  "img": "https://egyptdwa.com/uploads/drugs/pentox-400mg-sr-10-f-c-tab-24698.jpg",
+  "source_url": "https://egyptdwa.com/m/24698",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينتوكسال /",
+  "name_en": "PENTOXAL 100MG/5ML AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/pentoxal-100mg-5ml-amp-24700.jpg",
+  "source_url": "https://egyptdwa.com/m/24700",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوبوبروف / أورال",
+  "name_en": "PEOPOBRUF 50MG/1.25ML ORAL DROPS. 15 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/peopobruf-50mg-1-25ml-oral-drops-15-ml-24702.jpg",
+  "source_url": "https://egyptdwa.com/m/24702",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيبتولانز",
+  "name_en": "PEPTOLANZ 30MG 14 CAPS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/peptolanz-30mg-14-caps-24719.jpg",
+  "source_url": "https://egyptdwa.com/m/24719",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيرينيتي بابي",
+  "name_en": "PERENITE BABY CREAM 75 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/perenite-baby-cream-75-gm-24733.jpg",
+  "source_url": "https://egyptdwa.com/m/24733",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيريدول",
+  "name_en": "PERIDOL 100MG I.M. AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/peridol-100mg-i-m-amp-24746.jpg",
+  "source_url": "https://egyptdwa.com/m/24746",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيريدوماجيك 10 إكست. ريل",
+  "name_en": "PERIDOMAGIC 6 MG 10 EXT. REL TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/peridomagic-6-mg-10-ext-rel-tabs-24747.jpg",
+  "source_url": "https://egyptdwa.com/m/24747",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيريميترو ليغتينينج",
+  "name_en": "PERIMETRO LIGHTENING CREAM 50 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/perimetro-lightening-cream-50-ml-24750.jpg",
+  "source_url": "https://egyptdwa.com/m/24750",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيرين فيرمينج",
+  "name_en": "PERIN FIRMING CREAM 220 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/perin-firming-cream-220-ml-24752.jpg",
+  "source_url": "https://egyptdwa.com/m/24752",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيريتونيال دياليسيس إن جلوكوسي 1.7%",
+  "name_en": "PERITONEAL DIALYSIS SOLUTION (ACETATE) IN GLUCOSE 1.7% (1000ML)",
+  "img": "https://egyptdwa.com/uploads/drugs/peritoneal-dialysis-solution-acetate-in-1-7-glucose-1000ml-24759.jpg",
+  "source_url": "https://egyptdwa.com/m/24759",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيريتونيال دياليسيس إن جلوكوسي 4.25 %",
+  "name_en": "PERITONEAL DIALYSIS SOLUTION (LACTATE) IN GLUCOSE 4.25 % (1000ML)",
+  "img": "https://egyptdwa.com/uploads/drugs/peritoneal-dialysis-solution-acetate-in-1-7-glucose-1000ml-24759.jpg",
+  "source_url": "https://egyptdwa.com/m/24759",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيرماكس /",
+  "name_en": "PERMAX 100MG/5ML SUSP. 30ML",
+  "img": "https://egyptdwa.com/uploads/drugs/permax-100mg-5ml-susp-30ml-24770.jpg",
+  "source_url": "https://egyptdwa.com/m/24770",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيرني",
+  "name_en": "PERNY CREAM 75 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/perny-cream-75-gm-24771.jpg",
+  "source_url": "https://egyptdwa.com/m/24771",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيكسو",
+  "name_en": "PEXO TOPICAL LOTION 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/pexo-topical-lotion-50-gm-24782.jpg",
+  "source_url": "https://egyptdwa.com/m/24782",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوبينزيل 25%",
+  "name_en": "PHARCOBENZYL 25% LOTION 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/pharcobenzyl-25-lotion-120-ml-24784.jpg",
+  "source_url": "https://egyptdwa.com/m/24784",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فارماتروبيل / . /",
+  "name_en": "PHARMATROPIL 1GM/5ML 6 AMP. FOR I.V /I.M INJ.",
+  "img": "https://egyptdwa.com/uploads/drugs/pharmatropil-1gm-5ml-6-amp-for-i-v-i-m-inj-24848.jpg",
+  "source_url": "https://egyptdwa.com/m/24848",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فارميكس أنتي-باكتيريال بودي واش",
+  "name_en": "PHARMIX ANTI-BACTERIAL BODY WASH SPRAY 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/pharmix-anti-bacterial-body-wash-spray-100-ml-24849.jpg",
+  "source_url": "https://egyptdwa.com/m/24849",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فارميكس أنتي-باكتيريال هاند كليانسينج",
+  "name_en": "PHARMIX ANTI-BACTERIAL HAND CLEANSING GEL 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/pharmix-anti-bacterial-hand-cleansing-gel-100-gm-24850.jpg",
+  "source_url": "https://egyptdwa.com/m/24850",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاروجينتوني إار",
+  "name_en": "PHAROGENTONE EAR DROPS 5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/pharogentone-ear-drops-5-ml-24858.jpg",
+  "source_url": "https://egyptdwa.com/m/24858",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاروتوين",
+  "name_en": "PHAROTOIN 50MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/pharotoin-50mg-10-caps-24859.jpg",
+  "source_url": "https://egyptdwa.com/m/24859",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاروفيت إرون",
+  "name_en": "PHAROVIT IRON SYRUP 100ML",
+  "img": "https://egyptdwa.com/uploads/drugs/pharovit-iron-syrup-100ml-24860.jpg",
+  "source_url": "https://egyptdwa.com/m/24860",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فيدرا",
+  "name_en": "PHEDRA CREAM 120 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/phedra-cream-120-gm-24864.jpg",
+  "source_url": "https://egyptdwa.com/m/24864",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فينتوليبت / . . & سلوو",
+  "name_en": "PHENTOLEPT 250MG/5ML 5 AMP. FOR I.M. & SLOW I.V.",
+  "img": "https://egyptdwa.com/uploads/drugs/phentolept-250mg-5ml-5-amp-for-i-m-slow-i-v-24872.jpg",
+  "source_url": "https://egyptdwa.com/m/24872",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فينيليفريني 2.5% إيي أوسب 27",
+  "name_en": "PHENYLEPHRINE 2.5% EYE DROPS USP 27",
+  "img": "https://egyptdwa.com/uploads/drugs/phenylephrine-2-5-eye-drops-usp-27-24874.jpg",
+  "source_url": "https://egyptdwa.com/m/24874",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فينيتوين",
+  "name_en": "PHENYTOIN 100MG 40 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/phenytoin-100mg-40-caps-24880.jpg",
+  "source_url": "https://egyptdwa.com/m/24880",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فيلوباكسيني",
+  "name_en": "PHILOBAXINE 100MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/philobaxine-100mg-10-tab-24884.jpg",
+  "source_url": "https://egyptdwa.com/m/24884",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فيلوزاك",
+  "name_en": "PHILOZAC 10MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/philozac-10mg-10-caps-24885.jpg",
+  "source_url": "https://egyptdwa.com/m/24885",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فينديفان",
+  "name_en": "PHINDIVAN 50 MG 25 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/phindivan-50-mg-25-tabs-24888.jpg",
+  "source_url": "https://egyptdwa.com/m/24888",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوسفوبليكس إرون",
+  "name_en": "PHOSPHOPLEX IRON SYRUP 120ML(N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/phosphoplex-iron-syrup-120ml-24891.jpg",
+  "source_url": "https://egyptdwa.com/m/24891",
+  "reason": "visual_reject_wrong_pack"
  }
 ]
