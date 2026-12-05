@@ -12297,5 +12297,509 @@
   "img": "https://egyptdwa.com/uploads/drugs/nrg-10-original-solution-12-bottles-60-ml-23827.jpg",
   "source_url": "https://egyptdwa.com/m/23827",
   "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "نوكليوبوفير",
+  "name_en": "NUCLEOBUVIR 400MG 28 TABLETS",
+  "img": "https://egyptdwa.com/uploads/drugs/nucleobuvir-400mg-28-tablets-23831.jpg",
+  "source_url": "https://egyptdwa.com/m/23831",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "نيرين / 5 . إن",
+  "name_en": "NYRIN 50MG/5ML 5 SOL. IN AMP. FOR I.V INJ.",
+  "img": "https://egyptdwa.com/uploads/drugs/nyrin-50mg-5ml-5-sol-in-amp-for-i-v-inj-23916.jpg",
+  "source_url": "https://egyptdwa.com/m/23916",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "نيستاكورت-ن",
+  "name_en": "NYSTACORT-N CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/nystacort-n-cream-15-gm-23917.jpg",
+  "source_url": "https://egyptdwa.com/m/23917",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أو.ز",
+  "name_en": "O.Z TOPICAL CREAM 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/o-z-topical-cream-100-gm-23921.jpg",
+  "source_url": "https://egyptdwa.com/m/23921",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوسيانز",
+  "name_en": "OCEANZ 1000 MG 10 SACHETS",
+  "img": "https://egyptdwa.com/uploads/drugs/oceanz-1000-mg-10-sachets-23927.jpg",
+  "source_url": "https://egyptdwa.com/m/23927",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكتوكونفال 20 سكوريد",
+  "name_en": "OCTOCONVAL 800 MG 20 SCORED F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/octoconval-800-mg-20-scored-f-c-tabs-23936.jpg",
+  "source_url": "https://egyptdwa.com/m/23936",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكتوزينريف 6/",
+  "name_en": "OCTOZINREEF 6/25 MG 30 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/octozinreef-6-25-mg-30-caps-23949.jpg",
+  "source_url": "https://egyptdwa.com/m/23949",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكوجينت 3% إيي/إار",
+  "name_en": "OCUGENT 3% EYE/EAR DROPS (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/ocugent-3-eye-ear-drops-23957.jpg",
+  "source_url": "https://egyptdwa.com/m/23957",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكوسيلليرجي 0.05% إيي",
+  "name_en": "OCUSEELLERGE 0.05% EYE DROPS 5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ocuseellerge-0-05-eye-drops-5-ml-23963.jpg",
+  "source_url": "https://egyptdwa.com/m/23963",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكوتال-تيك إيي",
+  "name_en": "OCUTAL-TEC EYE DROP 15 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ocutal-tec-eye-drop-15-ml-23967.jpg",
+  "source_url": "https://egyptdwa.com/m/23967",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكوزوليني 0.05% إيي",
+  "name_en": "OCUZOLINE 0.05% EYE DROPS 10 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ocuzoline-0-05-eye-drops-10-ml-23968.jpg",
+  "source_url": "https://egyptdwa.com/m/23968",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوديمينت",
+  "name_en": "ODEMENT 40MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/odement-40mg-10-tab-23969.jpg",
+  "source_url": "https://egyptdwa.com/m/23969",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوديسبيرون 100/",
+  "name_en": "ODESPIRON 100/20MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/odespiron-100-20mg-30-tabs-23971.jpg",
+  "source_url": "https://egyptdwa.com/m/23971",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوديسبيرون 50/",
+  "name_en": "ODESPIRON 50/20MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/odespiron-100-20mg-30-tabs-23971.jpg",
+  "source_url": "https://egyptdwa.com/m/23971",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوفليسين 0.3% إيي",
+  "name_en": "OFLICIN 0.3% EYE DROPS 5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/oflicin-0-3-eye-drops-5-ml-23977.jpg",
+  "source_url": "https://egyptdwa.com/m/23977",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوفلوجويدي",
+  "name_en": "OFLOGUIDE 400MG 10 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/ofloguide-400mg-10-f-c-tab-23979.jpg",
+  "source_url": "https://egyptdwa.com/m/23979",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوفلوكسين",
+  "name_en": "OFLOXIN 200MG 10 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/ofloxin-200mg-10-f-c-tab-23985.jpg",
+  "source_url": "https://egyptdwa.com/m/23985",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوفتاديلاتي 1% إيي 10 سدو",
+  "name_en": "OFTADILATE 1% EYE DROPS 10*0.5 ML SDU (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/oftadilate-1-eye-drops-10-0-5-ml-sdu-23990.jpg",
+  "source_url": "https://egyptdwa.com/m/23990",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوفتاديلاتي 1% إيي 20 سدو",
+  "name_en": "OFTADILATE 1% EYE DROPS 20*0.5 ML SDU",
+  "img": "https://egyptdwa.com/uploads/drugs/oftadilate-1-eye-drops-10-0-5-ml-sdu-23990.jpg",
+  "source_url": "https://egyptdwa.com/m/23990",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوهما كاري جوم",
+  "name_en": "OHMA CARE GUM SOLUTION 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ohma-care-gum-solution-120-ml-23992.jpg",
+  "source_url": "https://egyptdwa.com/m/23992",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكانداب",
+  "name_en": "OKANDAB 75MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/okandab-75mg-10-caps-23993.jpg",
+  "source_url": "https://egyptdwa.com/m/23993",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أولفين 1%",
+  "name_en": "OLFEN 1% TOPICAL GEL 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/olfen-1-topical-gel-50-gm-24004.jpg",
+  "source_url": "https://egyptdwa.com/m/24004",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أولينو-ز مويستوريزينج",
+  "name_en": "OLINO-Z MOISTURIZING CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/olino-z-moisturizing-cream-30-gm-24010.jpg",
+  "source_url": "https://egyptdwa.com/m/24010",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوليترا",
+  "name_en": "OLITRA CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/olitra-cream-60-gm-24014.jpg",
+  "source_url": "https://egyptdwa.com/m/24014",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوليفيا",
+  "name_en": "OLIVIA CREAM 150 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/olivia-cream-150-gm-24015.jpg",
+  "source_url": "https://egyptdwa.com/m/24015",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أولميديبيني /",
+  "name_en": "OLMEDIPINE 5MG/40MG  20 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/olmedipine-5mg-40mg-20-f-c-tabs-24020.jpg",
+  "source_url": "https://egyptdwa.com/m/24020",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أولميساب",
+  "name_en": "OLMESAB 10 MG 20 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/olmesab-10-mg-20-f-c-tabs-24021.jpg",
+  "source_url": "https://egyptdwa.com/m/24021",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أولفير سكين",
+  "name_en": "OLVER SKIN LOTION 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/olver-skin-lotion-120-ml-24037.jpg",
+  "source_url": "https://egyptdwa.com/m/24037",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أومانوز",
+  "name_en": "OMANOZ 25 MG 10 CAP.",
+  "img": "https://egyptdwa.com/uploads/drugs/omanoz-25-mg-10-cap-24041.jpg",
+  "source_url": "https://egyptdwa.com/m/24041",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوميجاستازولي",
+  "name_en": "OMEGASTAZOLE 20MG 14 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/omegastazole-20mg-14-caps-24064.jpg",
+  "source_url": "https://egyptdwa.com/m/24064",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أومنيباكوي إ/مل إنترافاسكولار/إنتراثيكال",
+  "name_en": "OMNIPAQUE 300MG I/ML (100ML) INTRAVASCULAR/INTRATHECAL VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/omnipaque-300mg-i-ml-50ml-intravascular-intrathecal-vial-24091.jpg",
+  "source_url": "https://egyptdwa.com/m/24091",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أونسيد",
+  "name_en": "ONCED 5 MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/onced-5-mg-10-tab-24107.jpg",
+  "source_url": "https://egyptdwa.com/m/24107",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أونداميتيك /",
+  "name_en": "ONDAMETIC 4MG/2ML 5 AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/ondametic-4mg-2ml-5-ampoules-24113.jpg",
+  "source_url": "https://egyptdwa.com/m/24113",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوندوجراند",
+  "name_en": "ONDOGRAND 24MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/ondogrand-24mg-10-tab-24115.jpg",
+  "source_url": "https://egyptdwa.com/m/24115",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أونسيمي /",
+  "name_en": "ONSIME 1 GM I.M/I.V VIAL (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/onsime-1-gm-i-m-i-v-vial-24128.jpg",
+  "source_url": "https://egyptdwa.com/m/24128",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوني هاير",
+  "name_en": "ONY HAIR LOTION 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ony-hair-lotion-120-ml-24130.jpg",
+  "source_url": "https://egyptdwa.com/m/24130",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوفتاميسيتيني 0.5% إيي",
+  "name_en": "OPHTAMYCETINE 0.5% EYE DROPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/ophtamycetine-0-5-eye-drops-24138.jpg",
+  "source_url": "https://egyptdwa.com/m/24138",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوفتاتروف 0.004% إيي",
+  "name_en": "OPHTATROV 0.004% EYE DROPS 2.5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ophtatrov-0-004-eye-drops-2-5-ml-24139.jpg",
+  "source_url": "https://egyptdwa.com/m/24139",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوفتاتروف بلوس 0.004%/0.5% إيي",
+  "name_en": "OPHTATROV PLUS 0.004%/0.5% EYE DROPS 2.5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ophtatrov-plus-0-004-0-5-eye-drops-2-5-ml-24140.jpg",
+  "source_url": "https://egyptdwa.com/m/24140",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوبيكاست 14 سكوريد",
+  "name_en": "OPIKAST 10 MG 14 SCORED F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/opikast-10-mg-14-scored-f-c-tabs-24144.jpg",
+  "source_url": "https://egyptdwa.com/m/24144",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوبيكاست 14 تشيو",
+  "name_en": "OPIKAST 4 MG 14 CHEW. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/opikast-4-mg-21-chew-tabs-24145.jpg",
+  "source_url": "https://egyptdwa.com/m/24145",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوبيكاست 21 تشيو",
+  "name_en": "OPIKAST 4 MG 21 CHEW. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/opikast-4-mg-21-chew-tabs-24145.jpg",
+  "source_url": "https://egyptdwa.com/m/24145",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوبتيراي /مل",
+  "name_en": "OPTIRAY 300MG/ML I.V. 25 VIAL 50 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/optiray-300mg-ml-i-v-25-vial-50-ml-24178.jpg",
+  "source_url": "https://egyptdwa.com/m/24178",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوراسيف /",
+  "name_en": "ORACEF 100MG/5ML SUSP. 60ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/oracef-100mg-5ml-susp-60ml-24199.jpg",
+  "source_url": "https://egyptdwa.com/m/24199",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوراليكس أورال",
+  "name_en": "ORALEX ORAL GEL 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/oralex-oral-gel-15-gm-24209.jpg",
+  "source_url": "https://egyptdwa.com/m/24209",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوريلوكس /مل أورال",
+  "name_en": "ORELOX 8MG/ML ORAL SUSP. (CANCELLED)",
+  "img": "https://egyptdwa.com/uploads/drugs/orelox-8mg-ml-oral-susp-24244.jpg",
+  "source_url": "https://egyptdwa.com/m/24244",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أورينتال-ك أورال",
+  "name_en": "ORENTAL-C ORAL SPRAY 60 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/orental-c-oral-spray-60-ml-24247.jpg",
+  "source_url": "https://egyptdwa.com/m/24247",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أورفيكسيتين ./",
+  "name_en": "ORFIXITIN 1 GM I.M./I.V. VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/orfixitin-1-gm-i-m-i-v-vial-24249.jpg",
+  "source_url": "https://egyptdwa.com/m/24249",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أورجيكسيوم در",
+  "name_en": "ORGIXIUM 20 MG DR 21 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/orgixium-20-mg-dr-21-caps-24260.jpg",
+  "source_url": "https://egyptdwa.com/m/24260",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أورجوفيكساديني",
+  "name_en": "ORGOFEXADINE 180MG 10 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/orgofexadine-180mg-10-f-c-tab-24264.jpg",
+  "source_url": "https://egyptdwa.com/m/24264",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أورجوبروكسين",
+  "name_en": "ORGOPROXEN 500 MG 20 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/orgoproxen-500-mg-20-tab-24265.jpg",
+  "source_url": "https://egyptdwa.com/m/24265",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوريجين- ك1 تشيو",
+  "name_en": "ORIGIN- K1 10MG 30 F.C. CHEW. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/origin-k1-10mg-30-f-c-chew-tab-24273.jpg",
+  "source_url": "https://egyptdwa.com/m/24273",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوريون مولتي كونتاكت لينس",
+  "name_en": "ORION MULTI CONTACT LENS SOLUTION 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/orion-multi-contact-lens-solution-120-ml-24274.jpg",
+  "source_url": "https://egyptdwa.com/m/24274",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أورنيهيباراتي /",
+  "name_en": "ORNIHEPARATE 3GM/5GM 6 SACHETS",
+  "img": "https://egyptdwa.com/uploads/drugs/orniheparate-3gm-5gm-6-sachets-24284.jpg",
+  "source_url": "https://egyptdwa.com/m/24284",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أورنيتاتي /",
+  "name_en": "ORNITATE 5GM/10ML 5 AMP. FOR I.V. INF.",
+  "img": "https://egyptdwa.com/uploads/drugs/ornitate-5gm-10ml-5-amp-for-i-v-inf-24288.jpg",
+  "source_url": "https://egyptdwa.com/m/24288",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أورفينادريني-بلوس 50/",
+  "name_en": "ORPHENADRINE-PLUS 50/450MG 20 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/orphenadrine-plus-50-450mg-20-tabs-24300.jpg",
+  "source_url": "https://egyptdwa.com/m/24300",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوسكاسيف",
+  "name_en": "OSCASEEF 500MG 30 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/oscaseef-500mg-30-caps-24308.jpg",
+  "source_url": "https://egyptdwa.com/m/24308",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوسبيكسين /",
+  "name_en": "OSPEXIN 125MG/5ML SUSP. 60ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ospexin-125mg-5ml-susp-60ml-24318.jpg",
+  "source_url": "https://egyptdwa.com/m/24318",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوستيلوس 7 جر. أورال . إن ساتشيتس",
+  "name_en": "OSTELOS 7 GR.FOR ORAL SUSP. IN SACHETS (CANCELLED)",
+  "img": "https://egyptdwa.com/uploads/drugs/ostelos-7-gr-for-oral-susp-in-sachets-24326.jpg",
+  "source_url": "https://egyptdwa.com/m/24326",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوستيوبوسي 7 جر. إن ساتشيتس",
+  "name_en": "OSTEOPAUSE 2GM 7 GR. IN SACHETS (CANCELLED)",
+  "img": "https://egyptdwa.com/uploads/drugs/osteopause-2gm-7-gr-in-sachets-24338.jpg",
+  "source_url": "https://egyptdwa.com/m/24338",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوتا نيسي",
+  "name_en": "OTA NICE GEL 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/ota-nice-gel-50-gm-24346.jpg",
+  "source_url": "https://egyptdwa.com/m/24346",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوتاسي كاري توب",
+  "name_en": "OTACI CARE TOP. CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/otaci-care-top-cream-30-gm-24347.jpg",
+  "source_url": "https://egyptdwa.com/m/24347",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوتوفينيكول 5% إار",
+  "name_en": "OTOPHENICOL 5% EAR DROPS 10 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/otophenicol-5-ear-drops-10-ml-24352.jpg",
+  "source_url": "https://egyptdwa.com/m/24352",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوتتيليا ليكوي- فيمينيني واش",
+  "name_en": "OTTELIA LIQUI-GEL FEMININE WASH 200 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ottelia-liqui-gel-feminine-wash-200-ml-24365.jpg",
+  "source_url": "https://egyptdwa.com/m/24365",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكساليبتال /مل أورال",
+  "name_en": "OXALEPTAL 60MG/ML ORAL SUSP. 100ML",
+  "img": "https://egyptdwa.com/uploads/drugs/oxaleptal-60mg-ml-oral-susp-100ml-24372.jpg",
+  "source_url": "https://egyptdwa.com/m/24372",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكساليبلاتين هوسبيرا",
+  "name_en": "OXALIPLATIN HOSPIRA 100 MG VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/oxaliplatin-hospira-100-mg-vial-24377.jpg",
+  "source_url": "https://egyptdwa.com/m/24377",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكسابرين-ميسر",
+  "name_en": "OXAPRIN-MISR 600 MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/oxaprin-misr-600-mg-10-tab-24385.jpg",
+  "source_url": "https://egyptdwa.com/m/24385",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكسازوليد / بد. أورال",
+  "name_en": "OXAZOLID 100MG/5ML PD. FOR ORAL SUSP. 150 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/oxazolid-100mg-5ml-pd-for-oral-susp-150-ml-24390.jpg",
+  "source_url": "https://egyptdwa.com/m/24390",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكسيلاكوري 0.2%",
+  "name_en": "OXELACURE 0.2% SYRUP 125 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/oxelacure-0-2-syrup-125-ml-24392.jpg",
+  "source_url": "https://egyptdwa.com/m/24392",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكسفريش توتال كاري",
+  "name_en": "OXFRESH GEL TOTAL CARE 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/oxfresh-gel-total-care-100-ml-24396.jpg",
+  "source_url": "https://egyptdwa.com/m/24396",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكسيتيكس",
+  "name_en": "OXITEX 14 SACHETS*5GM",
+  "img": "https://egyptdwa.com/uploads/drugs/oxitex-14-sachets-5-gm-24405.jpg",
+  "source_url": "https://egyptdwa.com/m/24405",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أوكسوراتي /مل",
+  "name_en": "OXURATE 1MG/ML SYRUP 120ML",
+  "img": "https://egyptdwa.com/uploads/drugs/oxurate-1mg-ml-syrup-120ml-24407.jpg",
+  "source_url": "https://egyptdwa.com/m/24407",
+  "reason": "visual_reject_wrong_pack"
  }
 ]
