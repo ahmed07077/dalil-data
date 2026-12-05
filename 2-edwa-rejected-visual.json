@@ -7565,5 +7565,334 @@
   "img": "https://egyptdwa.com/uploads/drugs/flucand-2mg-ml-vial-for-inf-19201.jpg",
   "source_url": "https://egyptdwa.com/m/19201",
   "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فلوموسين",
+  "name_en": "FLUMOCIN 1GM VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/flumocin-1gm-vial-19217.jpg",
+  "source_url": "https://egyptdwa.com/m/19217",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فلونزابيني 6/",
+  "name_en": "FLUNZAPINE 6/25 MG 20 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/flunzapine-12-25-mg-20-caps-19228.jpg",
+  "source_url": "https://egyptdwa.com/m/19228",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فلووريسساين",
+  "name_en": "FLUORESCEIN 500 MG I.V. AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/fluorescein-500-mg-i-v-amp-19232.jpg",
+  "source_url": "https://egyptdwa.com/m/19232",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فلوفاستاتين",
+  "name_en": "FLUVASTATIN 80MG 14 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/fluvastatin-80mg-14-f-c-tab-19247.jpg",
+  "source_url": "https://egyptdwa.com/m/19247",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فلوفيرمال",
+  "name_en": "FLUVERMAL 100 MG 18 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/fluvermal-100-mg-18-tab-19250.jpg",
+  "source_url": "https://egyptdwa.com/m/19250",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فلوفيكسال /مل . ديب",
+  "name_en": "FLUVIXAL 20MG/ML AMP. FOR DEEP I.M. INJ.",
+  "img": "https://egyptdwa.com/uploads/drugs/fluvixal-20mg-ml-amp-for-deep-i-m-inj-19253.jpg",
+  "source_url": "https://egyptdwa.com/m/19253",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوللووسياسي",
+  "name_en": "FOLLOWCEASE SYRUP 120 ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/followcease-syrup-120-ml-19300.jpg",
+  "source_url": "https://egyptdwa.com/m/19300",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كراك",
+  "name_en": "FOR CRACK CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/for-crack-cream-50-gm-19315.jpg",
+  "source_url": "https://egyptdwa.com/m/19315",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوراكت ماسساجي",
+  "name_en": "FORACT MASSAGE CREAM 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/foract-massage-cream-100-gm-19318.jpg",
+  "source_url": "https://egyptdwa.com/m/19318",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فورانا",
+  "name_en": "FORANA GEL 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/forana-gel-60-gm-19321.jpg",
+  "source_url": "https://egyptdwa.com/m/19321",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فورسوري هاير كونديتيونينج",
+  "name_en": "FORSURE HAIR CONDITIONING LOTION 200 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/forsure-hair-conditioning-lotion-200-ml-19334.jpg",
+  "source_url": "https://egyptdwa.com/m/19334",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فورتاتيك تشيلدرين",
+  "name_en": "FORTATEC CHILDREN 10 GM 10 SACHETS",
+  "img": "https://egyptdwa.com/uploads/drugs/fortatec-children-10-gm-10-sachets-19338.jpg",
+  "source_url": "https://egyptdwa.com/m/19338",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فورتزار 100/",
+  "name_en": "FORTZAAR 100/25MG 8 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/fortzaar-100-25mg-8-tab-19360.jpg",
+  "source_url": "https://egyptdwa.com/m/19360",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوسفورون",
+  "name_en": "FOSFORON 3GM 1 SACHET",
+  "img": "https://egyptdwa.com/uploads/drugs/fosforon-3gm-1-sachet-19365.jpg",
+  "source_url": "https://egyptdwa.com/m/19365",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوستينو 2%",
+  "name_en": "FOSTINO 2% TOPICAL GEL 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fostino-2-topical-gel-15-gm-19369.jpg",
+  "source_url": "https://egyptdwa.com/m/19369",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوستينوكورت",
+  "name_en": "FOSTINOCORT TOPICAL CREAM 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fostinocort-topical-cream-20-gm-19370.jpg",
+  "source_url": "https://egyptdwa.com/m/19370",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فري",
+  "name_en": "FREE SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/free-syrup-120-ml-19400.jpg",
+  "source_url": "https://egyptdwa.com/m/19400",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فريش فاج",
+  "name_en": "FRESH VAG. GEL 75 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fresh-vag-gel-75-gm-19404.jpg",
+  "source_url": "https://egyptdwa.com/m/19404",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فريشين",
+  "name_en": "FRESHEN CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/freshen-cream-30-gm-19406.jpg",
+  "source_url": "https://egyptdwa.com/m/19406",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فروزيكس",
+  "name_en": "FRUZEX 40MG 12 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/fruzex-40mg-12-tab-19436.jpg",
+  "source_url": "https://egyptdwa.com/m/19436",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوسيفاك 2%",
+  "name_en": "FUCIPHAC 2% CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fuciphac-2-cream-15-gm-19454.jpg",
+  "source_url": "https://egyptdwa.com/m/19454",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوسيثالميك 1% فيسكوس إيي",
+  "name_en": "FUCITHALMIC 1% VISCOUS EYE DROPS 5 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fucithalmic-1-viscous-eye-drops-5-gm-19455.jpg",
+  "source_url": "https://egyptdwa.com/m/19455",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فونجيسيل 0.5%",
+  "name_en": "FUNGICIL 0.5% OINT. 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fungicil-0-5-oint-30-gm-19467.jpg",
+  "source_url": "https://egyptdwa.com/m/19467",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فونجيفري 100000 إ.أو./مل أورال",
+  "name_en": "FUNGIFREE 100000 I.U./ML ORAL DROPS 30 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/fungifree-100000-i-u-ml-oral-drops-30-ml-19468.jpg",
+  "source_url": "https://egyptdwa.com/m/19468",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فورازولي بيدياتريك",
+  "name_en": "FURAZOLE PEDIATRIC SUSP. 100ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/furazole-pediatric-susp-100ml-19482.jpg",
+  "source_url": "https://egyptdwa.com/m/19482",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فورفوريل / أورال",
+  "name_en": "FURFURIL 220MG/5ML ORAL 60ML SUSP.",
+  "img": "https://egyptdwa.com/uploads/drugs/furfuril-220mg-5ml-oral-susp-90-ml-19486.jpg",
+  "source_url": "https://egyptdwa.com/m/19486",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوريكسدار",
+  "name_en": "FURIXDAR 500 MG 10 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/furixdar-500-mg-10-tabs-19487.jpg",
+  "source_url": "https://egyptdwa.com/m/19487",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوروريتيك",
+  "name_en": "FURORETIC 20 MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/furoretic-20-mg-30-tabs-19488.jpg",
+  "source_url": "https://egyptdwa.com/m/19488",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوريكسيل",
+  "name_en": "FURYXEL 200MG 10 CAPSULES",
+  "img": "https://egyptdwa.com/uploads/drugs/furyxel-200mg-10-capsules-19496.jpg",
+  "source_url": "https://egyptdwa.com/m/19496",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوسيديك أسيد 2%",
+  "name_en": "FUSIDIC ACID 2% GEL 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fusidic-acid-2-gel-15-gm-19505.jpg",
+  "source_url": "https://egyptdwa.com/m/19505",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوسيديك بلوس",
+  "name_en": "FUSIDIC PLUS TOPICAL CREAM 15GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fusidic-plus-topical-cream-15gm-19506.jpg",
+  "source_url": "https://egyptdwa.com/m/19506",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوتانورم",
+  "name_en": "FUTANORM 30 MG 10 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/futanorm-30-mg-10-tabs-19509.jpg",
+  "source_url": "https://egyptdwa.com/m/19509",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فوتاتريات",
+  "name_en": "FUTATREAT 250 MG 20 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/futatreat-250mg-20-f-c-tab-19519.jpg",
+  "source_url": "https://egyptdwa.com/m/19519",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جابلوفاك",
+  "name_en": "GABLOVAC 150MG 10 CAPSULE",
+  "img": "https://egyptdwa.com/uploads/drugs/gablovac-150mg-10-capsule-19539.jpg",
+  "source_url": "https://egyptdwa.com/m/19539",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاداسين",
+  "name_en": "GADACIN CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/gadacin-cream-50-gm-19541.jpg",
+  "source_url": "https://egyptdwa.com/m/19541",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاللديبيدرا",
+  "name_en": "GALLDEPEDRA 300 MG F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/galldepedra-300mg-f-c-tabs-19544.jpg",
+  "source_url": "https://egyptdwa.com/m/19544",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جانديل",
+  "name_en": "GANDEL CREAM 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/gandel-cream-100-gm-19552.jpg",
+  "source_url": "https://egyptdwa.com/m/19552",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جابسولوكس",
+  "name_en": "GAPSOLOX 150MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/gapsolox-150mg-10-caps-19556.jpg",
+  "source_url": "https://egyptdwa.com/m/19556",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جارماستان ن",
+  "name_en": "GARMASTAN N  0.05GM OINT.",
+  "img": "https://egyptdwa.com/uploads/drugs/garmastan-n-0-05gm-oint-19577.jpg",
+  "source_url": "https://egyptdwa.com/m/19577",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاسيوفلاتيكس 20 تشيو",
+  "name_en": "GASEOFLATEX 125MG 20 CHEW. TAB. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/gaseoflatex-125mg-20-chew-tab-19581.jpg",
+  "source_url": "https://egyptdwa.com/m/19581",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاست مينوكسي 5%",
+  "name_en": "GAST MINOXY 5% TOPICAL SOLUTION",
+  "img": "https://egyptdwa.com/uploads/drugs/gast-minoxy-5-topical-solution-19585.jpg",
+  "source_url": "https://egyptdwa.com/m/19585",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاستاموكساسيني",
+  "name_en": "GASTAMOXACINE 400MG 7 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/gastamoxacine-400mg-7-f-c-tab-19586.jpg",
+  "source_url": "https://egyptdwa.com/m/19586",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاستوبينز 20% توب",
+  "name_en": "GASTOBENZ 20% (25ML) TOP. SPRAY SOL.",
+  "img": "https://egyptdwa.com/uploads/drugs/gastobenz-20-25ml-top-spray-sol-19587.jpg",
+  "source_url": "https://egyptdwa.com/m/19587",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاستروفام /",
+  "name_en": "GASTROFAM 40MG/5ML SUSP. 60ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/gastrofam-40mg-5ml-susp-60ml-19605.jpg",
+  "source_url": "https://egyptdwa.com/m/19605",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاستروموتيل /مل أورال",
+  "name_en": "GASTROMOTIL 1MG/ML ORAL SUSP. 200ML",
+  "img": "https://egyptdwa.com/uploads/drugs/gastromotil-1mg-ml-oral-susp-200ml-19610.jpg",
+  "source_url": "https://egyptdwa.com/m/19610",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاستروتيديني / 3 ./",
+  "name_en": "GASTROTIDINE 20 MG/2ML 3 I.M./I.V. AMPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/gastrotidine-20mg-2ml-3-i-m-i-v-ampoules-19617.jpg",
+  "source_url": "https://egyptdwa.com/m/19617",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "جاتيلوكس",
+  "name_en": "GATILOX 400MG 5 F.C. TAB. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/gatilox-400mg-5-f-c-tab-19620.jpg",
+  "source_url": "https://egyptdwa.com/m/19620",
+  "reason": "visual_reject_wrong_pack"
  }
 ]
