@@ -6816,5 +6816,425 @@
   "img": "https://egyptdwa.com/uploads/drugs/episovir-400mg-28-f-c-tablets-18462.jpg",
   "source_url": "https://egyptdwa.com/m/18462",
   "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إبيتيموزال إيي",
+  "name_en": "EPITIMOZAL EYE DROPS 5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/epitimozal-eye-drops-5-ml-18467.jpg",
+  "source_url": "https://egyptdwa.com/m/18467",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إبيفال /",
+  "name_en": "EPIVAL 10MG/2ML 3 AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/epival-10mg-2ml-3-amp-18469.jpg",
+  "source_url": "https://egyptdwa.com/m/18469",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إبيفيل",
+  "name_en": "EPIVEL CREAM 80 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/epivel-cream-80-gm-18470.jpg",
+  "source_url": "https://egyptdwa.com/m/18470",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إبوسين /مل",
+  "name_en": "EPOSIN 20MG/ML VIAL (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/eposin-20mg-ml-vial-18486.jpg",
+  "source_url": "https://egyptdwa.com/m/18486",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إربيتوكس /",
+  "name_en": "ERBITUX 100MG/20ML VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/erbitux-100mg-20ml-vial-18508.jpg",
+  "source_url": "https://egyptdwa.com/m/18508",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إردوليتيك / بد. أورال",
+  "name_en": "ERDOLYTIC 175MG/5ML PD. FOR ORAL SUSP. 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/erdolytic-175mg-pd-for-oral-susp-100-ml-18509.jpg",
+  "source_url": "https://egyptdwa.com/m/18509",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إردوليتيك",
+  "name_en": "ERDOLYTIC 300 MG 20 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/erdolytic-300-mg-20-caps-18510.jpg",
+  "source_url": "https://egyptdwa.com/m/18510",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إردوتينول",
+  "name_en": "ERDOTINOL 300MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/erdotinol-300mg-10-caps-18512.jpg",
+  "source_url": "https://egyptdwa.com/m/18512",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إريكانوفا 4 ديسينتيج",
+  "name_en": "ERECANOVA 10 MG 4 DISINTEG. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/erecanova-10-mg-4-disinteg-tabs-18514.jpg",
+  "source_url": "https://egyptdwa.com/m/18514",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إريكتاماكس",
+  "name_en": "ERECTAMAX 20 MG 2 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/erectamax-20-mg-2-f-c-tab-18517.jpg",
+  "source_url": "https://egyptdwa.com/m/18517",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إرجوكونازول",
+  "name_en": "ERGOCONAZOL 200 MG 10 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/ergoconazol-200mg-10-f-c-tabs-18521.jpg",
+  "source_url": "https://egyptdwa.com/m/18521",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إريثروسين /",
+  "name_en": "ERYTHROCIN 200 MG/5ML SUSP. 60ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/erythrocin-200-mg-5ml-susp-60ml-18528.jpg",
+  "source_url": "https://egyptdwa.com/m/18528",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إريثروبريم دري",
+  "name_en": "ERYTHROPRIM DRY SUSP. 80ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/erythroprim-dry-susp-80ml-18536.jpg",
+  "source_url": "https://egyptdwa.com/m/18536",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إسيليناتي /",
+  "name_en": "ESELINATE 250MG/2ML 2 AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/eselinate-250mg-2ml-2-amp-18548.jpg",
+  "source_url": "https://egyptdwa.com/m/18548",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إسليكاربا",
+  "name_en": "ESLICARBA 400 MG 20 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/eslicarba-400-mg-20-tabs-18549.jpg",
+  "source_url": "https://egyptdwa.com/m/18549",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إسروبلاد توب",
+  "name_en": "ESROBLAD 100MG TOP. GEL 30 SACHETS",
+  "img": "https://egyptdwa.com/uploads/drugs/esroblad-100mg-top-gel-30-sachets-18577.jpg",
+  "source_url": "https://egyptdwa.com/m/18577",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إستوفلار 0.25/",
+  "name_en": "ESTOVLAR 0.25/0.035MG 21 TABS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/estovlar-0-25-0-035mg-21-tabs-18589.jpg",
+  "source_url": "https://egyptdwa.com/m/18589",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إستريللا",
+  "name_en": "ESTRELLA CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/estrella-cream-60-gm-18592.jpg",
+  "source_url": "https://egyptdwa.com/m/18592",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إتودولاك",
+  "name_en": "ETODOLAC 300MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/etodolac-300mg-10-tab-18613.jpg",
+  "source_url": "https://egyptdwa.com/m/18613",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إوبيفالجان /",
+  "name_en": "EUPIFALGAN 1GM/100ML VIAL FOR I.V. INF. 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/eupifalgan-1gm-100ml-vial-for-i-v-inf-100-ml-18636.jpg",
+  "source_url": "https://egyptdwa.com/m/18636",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إوبيفورا /مل 5",
+  "name_en": "EUPIVORA 1MG/ML 5  I.V. AMPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/eupivora-1mg-ml-5-amps-i-v-18639.jpg",
+  "source_url": "https://egyptdwa.com/m/18639",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إوبيفورا",
+  "name_en": "EUPIVORA 2 MG 4 F.C.TABS.(N/A YET)",
+  "img": "https://egyptdwa.com/uploads/drugs/eupivora-2-mg-4-f-c-tabs-18640.jpg",
+  "source_url": "https://egyptdwa.com/m/18640",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إوبيفورا / 5",
+  "name_en": "EUPIVORA 3MG/3ML 5 I.V. AMPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/eupivora-3mg-3ml-5-amps-i-v-18641.jpg",
+  "source_url": "https://egyptdwa.com/m/18641",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إوروبوتامين",
+  "name_en": "EUROBUTAMIN 200MG 20 F.C. TAB. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/eurobutamin-200mg-20-f-c-tab-18645.jpg",
+  "source_url": "https://egyptdwa.com/m/18645",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إوروبوتامين 15 سكوريد",
+  "name_en": "EUROBUTAMIN 400MG 15 SCORED F.C. TAB. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/eurobutamin-400mg-15-scored-f-c-tab-18646.jpg",
+  "source_url": "https://egyptdwa.com/m/18646",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إوروفاسكوليتا مر",
+  "name_en": "EUROVASCULITA MR 35MG 30 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/eurovasculita-mr-35mg-30-f-c-tab-18654.jpg",
+  "source_url": "https://egyptdwa.com/m/18654",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إوتاكسير",
+  "name_en": "EUTAXER 20 MG VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/eutaxer-20-mg-vial-18656.jpg",
+  "source_url": "https://egyptdwa.com/m/18656",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إف جيريا",
+  "name_en": "EV GERIA CREAM 40 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/ev-geria-cream-40-gm-18665.jpg",
+  "source_url": "https://egyptdwa.com/m/18665",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إكساسينوب",
+  "name_en": "EXACINOP 500 MG 10 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/exacinop-500-mg-10-f-c-tabs-18675.jpg",
+  "source_url": "https://egyptdwa.com/m/18675",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إكساميدي /مل",
+  "name_en": "EXAMIDE 10MG/ML AMP. FOR I.V INJ.",
+  "img": "https://egyptdwa.com/uploads/drugs/examide-10mg-ml-amp-for-i-v-inj-18679.jpg",
+  "source_url": "https://egyptdwa.com/m/18679",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إكساريتيك /",
+  "name_en": "EXARETIC 20MG/2ML 3 AMP",
+  "img": "https://egyptdwa.com/uploads/drugs/exaretic-20mg-2ml-3-amp-18684.jpg",
+  "source_url": "https://egyptdwa.com/m/18684",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إكسسيلسا",
+  "name_en": "EXCELSA 10 MG 14 F.C.TABS.",
+  "img": "https://egyptdwa.com/assets/img/drug.svg",
+  "source_url": "https://egyptdwa.com/m/18687",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فارديناكاري",
+  "name_en": "VARDINACARE 2.5 MG 30 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/vardinacare-2-5mg-30-tab-18705.jpg",
+  "source_url": "https://egyptdwa.com/m/18705",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إكسوكالم ماسساجي",
+  "name_en": "EXOCALM MASSAGE CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/exocalm-massage-cream-50-gm-18711.jpg",
+  "source_url": "https://egyptdwa.com/m/18711",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إكسوميلاتيني",
+  "name_en": "EXOMELATINE 25 MG 10 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/exomelatine-25mg-10-f-c-tabs-18714.jpg",
+  "source_url": "https://egyptdwa.com/m/18714",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إكسترا فيتول بلوس",
+  "name_en": "EXTRA VITOL PLUS SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/extra-vitol-plus-syrup-120-ml-18724.jpg",
+  "source_url": "https://egyptdwa.com/m/18724",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إكستراسولف",
+  "name_en": "EXTRASOLV SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/extrasolv-syrup-120-ml-18727.jpg",
+  "source_url": "https://egyptdwa.com/m/18727",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إيي ميكس إيي كونتور",
+  "name_en": "EYE MIX EYE CONTOUR GEL 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/eye-mix-eye-contour-gel-30-gm-18735.jpg",
+  "source_url": "https://egyptdwa.com/m/18735",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إزاليك 20%",
+  "name_en": "EZALIC 20% CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/ezalic-20-cream-30-gm-18743.jpg",
+  "source_url": "https://egyptdwa.com/m/18743",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إزابينتين",
+  "name_en": "EZAPENTIN 300MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/ezapentin-300mg-10-caps-18748.jpg",
+  "source_url": "https://egyptdwa.com/m/18748",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إزيتيميبي",
+  "name_en": "EZETIMIBE 10MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/ezetimibe-10mg-10-tab-18760.jpg",
+  "source_url": "https://egyptdwa.com/m/18760",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "إزيبينت",
+  "name_en": "EZYPENT GEL 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/ezypent-gel-30-gm-18764.jpg",
+  "source_url": "https://egyptdwa.com/m/18764",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاكتو",
+  "name_en": "FAKTU OINT. 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/faktu-oint-30-gm-18770.jpg",
+  "source_url": "https://egyptdwa.com/m/18770",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فالكو",
+  "name_en": "FALCO VAGINAL CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/falco-vaginal-cream-30-gm-18774.jpg",
+  "source_url": "https://egyptdwa.com/m/18774",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فالكوميكس",
+  "name_en": "FALCOMIX SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/falcomix-syrup-120-ml-18775.jpg",
+  "source_url": "https://egyptdwa.com/m/18775",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فامالزيل",
+  "name_en": "FAMALZYL 8 MG 10 F.C. TABS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/famalzyl-8-mg-10-f-c-tabs-18783.jpg",
+  "source_url": "https://egyptdwa.com/m/18783",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاموكس /",
+  "name_en": "FAMOX 250MG/5ML SUSP. 60ML",
+  "img": "https://egyptdwa.com/uploads/drugs/famox-250mg-5ml-susp-60ml-18789.jpg",
+  "source_url": "https://egyptdwa.com/m/18789",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوسين 0.1%",
+  "name_en": "FARCOCIN 0.1% CREAM 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/farcocin-0-1-cream-20-gm-18798.jpg",
+  "source_url": "https://egyptdwa.com/m/18798",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوكروم 4% إيي",
+  "name_en": "FARCOCROM 4% EYE DROPS 10 ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/farcocrom-4-eye-drops-10-ml-18800.jpg",
+  "source_url": "https://egyptdwa.com/m/18800",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوداروني",
+  "name_en": "FARCODARONE 200MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/farcodarone-200mg-30-tab-18801.jpg",
+  "source_url": "https://egyptdwa.com/m/18801",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوميثاسين 1%",
+  "name_en": "FARCOMETHACIN 1% TOPICAL GEL 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/farcomethacin-1-topical-gel-20-gm-18808.jpg",
+  "source_url": "https://egyptdwa.com/m/18808",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوفيلليني 5 بايد.سوبب",
+  "name_en": "FARCOPHYLLINE 125MG 5 PAED.SUPP.",
+  "img": "https://egyptdwa.com/uploads/drugs/farcophylline-125mg-5-paed-supp-18812.jpg",
+  "source_url": "https://egyptdwa.com/m/18812",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوريلاكسين 5 أدولت سوبب",
+  "name_en": "FARCORELAXIN 10MG 5 ADULT SUPP.",
+  "img": "https://egyptdwa.com/uploads/drugs/farcorelaxin-10mg-5-adult-supp-18816.jpg",
+  "source_url": "https://egyptdwa.com/m/18816",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوريلاكسين /مل",
+  "name_en": "FARCORELAXIN 1MG/ML SYRUP 120ML",
+  "img": "https://egyptdwa.com/uploads/drugs/farcorelaxin-1mg-ml-syrup-120ml-18817.jpg",
+  "source_url": "https://egyptdwa.com/m/18817",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوريلاكسين ./",
+  "name_en": "FARCORELAXIN 20MG I.V./I.M. 3 AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/farcorelaxin-20mg-i-v-i-m-3-amp-18818.jpg",
+  "source_url": "https://egyptdwa.com/m/18818",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوريلاكسين 5 إنفانتيلي سوبب",
+  "name_en": "FARCORELAXIN 7.5MG 5 INFANTILE SUPP.",
+  "img": "https://egyptdwa.com/uploads/drugs/farcorelaxin-7-5mg-5-infantile-supp-18819.jpg",
+  "source_url": "https://egyptdwa.com/m/18819",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركوسيف ./",
+  "name_en": "FARCOSEF 1GM I.V./I.M.VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/farcosef-1gm-i-v-i-m-vial-18820.jpg",
+  "source_url": "https://egyptdwa.com/m/18820",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاركيلو",
+  "name_en": "FARKELO CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/farkelo-cream-50-gm-18833.jpg",
+  "source_url": "https://egyptdwa.com/m/18833",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاروريكتا",
+  "name_en": "FARORECTA 10 MG 12 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/farorecta-10mg-4-f-c-tablets-18837.jpg",
+  "source_url": "https://egyptdwa.com/m/18837",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "فاست كاري",
+  "name_en": "FAST CARE CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/fast-care-cream-30-gm-18843.jpg",
+  "source_url": "https://egyptdwa.com/m/18843",
+  "reason": "visual_reject_wrong_pack"
  }
 ]
