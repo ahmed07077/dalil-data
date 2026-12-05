@@ -175,192 +175,80 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أ1",
-  "name_en": "A1 CREAM 100 GM",
-  "img": "https://egyptdwa.com/uploads/drugs/a1-cream-100-gm-7.jpg",
-  "source_url": "https://egyptdwa.com/m/7",
+  "name_ar": "ميكوكورت",
+  "name_en": "MYCOCORT CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/mycocort-cream-15-gm-8481.jpg",
+  "source_url": "https://egyptdwa.com/m/8481",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبيفاك /مل",
-  "name_en": "ABEVAC 1MG/ML VIAL",
-  "img": "https://egyptdwa.com/uploads/drugs/abevac-1mg-ml-vial-11.jpg",
-  "source_url": "https://egyptdwa.com/m/11",
+  "name_ar": "نيبيرالين",
+  "name_en": "NEPIRALIN 200 MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/nepiralin-200-mg-10-tab-8705.jpg",
+  "source_url": "https://egyptdwa.com/m/8705",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبيلاكسيني 5 إنفانتيلي سوبب",
-  "name_en": "ABILAXINE 5MG 5 INFANTILE SUPP.",
-  "img": "https://egyptdwa.com/uploads/drugs/abilaxine-5mg-5-infantile-supp-16.jpg",
-  "source_url": "https://egyptdwa.com/m/16",
+  "name_ar": "نيرفاتيكا",
+  "name_en": "NERVATYCA 150 MG 20 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/nervatyca-150-mg-20-caps-8716.jpg",
+  "source_url": "https://egyptdwa.com/m/8716",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبيليا",
-  "name_en": "ABILIA 20MG 30 F.C.TABS.",
-  "img": "https://egyptdwa.com/uploads/drugs/abilia-20mg-10-f-c-tabs-18.jpg",
-  "source_url": "https://egyptdwa.com/m/18",
+  "name_ar": "نيوروسيت 20%",
+  "name_en": "NEUROCET 20% 120ML SYRUP",
+  "img": "https://egyptdwa.com/uploads/drugs/neurocet-1000mg-syrup-120-ml-8751.jpg",
+  "source_url": "https://egyptdwa.com/m/8751",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبيليفي 10 ديسكميلت أوراللي ديس",
-  "name_en": "ABILIFY 15 MG 10 DISCMELT ORALLY DIS.TABS. (N/A)",
-  "img": "https://egyptdwa.com/uploads/drugs/abilify-15-mg-10-discmelt-orally-dis-tabs-21.jpg",
-  "source_url": "https://egyptdwa.com/m/21",
+  "name_ar": "نياسبان 14 برولونجيد ريلياسي",
+  "name_en": "NIASPAN 1000MG 14 PROLONGED RELEASE TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/niaspan-1000mg-14-prolonged-release-tab-8814.jpg",
+  "source_url": "https://egyptdwa.com/m/8814",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبيليفي",
-  "name_en": "ABILIFY 15 MG 10 TABS.",
-  "img": "https://egyptdwa.com/uploads/drugs/abilify-15-mg-10-tabs-22.jpg",
-  "source_url": "https://egyptdwa.com/m/22",
+  "name_ar": "نيسي بابي",
+  "name_en": "NICE BABY OINT. 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/nice-baby-20g-oint-8824.jpg",
+  "source_url": "https://egyptdwa.com/m/8824",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبيليفي",
-  "name_en": "ABILIFY 5 MG 10 TABS.",
-  "img": "https://egyptdwa.com/uploads/drugs/abilify-5mg-10-tabs-23.jpg",
-  "source_url": "https://egyptdwa.com/m/23",
+  "name_ar": "نيزابيكس /جم",
+  "name_en": "NIZAPEX 20MG/GM SHAMPOO 80 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/nizapex-20mg-gm-shampoo-80-ml-8908.jpg",
+  "source_url": "https://egyptdwa.com/m/8908",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبرامموني /مل",
-  "name_en": "ABRAMMUNE 100MG/ML SYRUP(N/A YET)",
-  "img": "https://egyptdwa.com/uploads/drugs/abrammune-100mg-ml-syrup-n-a-yet-31.jpg",
-  "source_url": "https://egyptdwa.com/m/31",
+  "name_ar": "نوسكابيني /",
+  "name_en": "NOSCAPINE 15MG/5ML 100ML SYRUP",
+  "img": "https://egyptdwa.com/uploads/drugs/noscapine-syrup-100-ml-15mg-5ml-9019.jpg",
+  "source_url": "https://egyptdwa.com/m/9019",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبرامموني",
-  "name_en": "ABRAMMUNE 25 MG 10 CAPS.(N/A YET)",
-  "img": "https://egyptdwa.com/uploads/drugs/abrammune-25-mg-10-caps-n-a-yet-32.jpg",
-  "source_url": "https://egyptdwa.com/m/32",
+  "name_ar": "أوكتوترامادول",
+  "name_en": "OCTOTRAMADOL 100 MG 3 AMPS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/octotramadol-100-mg-3-amp-9132.jpg",
+  "source_url": "https://egyptdwa.com/m/9132",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبرامموني",
-  "name_en": "ABRAMMUNE 50 MG 10 CAPS.(N/A YET)",
-  "img": "https://egyptdwa.com/uploads/drugs/abrammune-50-mg-10-caps-n-a-yet-33.jpg",
-  "source_url": "https://egyptdwa.com/m/33",
+  "name_ar": "أوكوكاربيني 3% إيي",
+  "name_en": "OCUCARPINE 3% EYE DROPS 10 ML(N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/ocucarpine-2-eye-drops-10ml-9142.jpg",
+  "source_url": "https://egyptdwa.com/m/9142",
   "reason": "visual_reject_wrong_pack"
  },
  {
-  "name_ar": "أبرامموني /مل",
-  "name_en": "ABRAMMUNE 50MG/ML SYRUP(N/A YET)",
-  "img": "https://egyptdwa.com/uploads/drugs/abrammune-50mg-ml-syrup-n-a-yet-34.jpg",
-  "source_url": "https://egyptdwa.com/m/34",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أسيتابروفين",
-  "name_en": "ACETAPROFEN 100ML SUSP.",
-  "img": "https://egyptdwa.com/uploads/drugs/acetaprofen-100ml-susp-44.jpg",
-  "source_url": "https://egyptdwa.com/m/44",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أسيتابروفين",
-  "name_en": "ACETAPROFEN 120ML SUSP.",
-  "img": "https://egyptdwa.com/uploads/drugs/acetaprofen-120ml-susp-45.jpg",
-  "source_url": "https://egyptdwa.com/m/45",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أسيتورفان إنفانت أورال ساتشيتس",
-  "name_en": "ACETORPHAN INFANT 10MG ORAL SACHETS",
-  "img": "https://egyptdwa.com/uploads/drugs/acetorphan-infant-10mg-oral-sachets-48.jpg",
-  "source_url": "https://egyptdwa.com/m/48",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أسيكوني-س أورال",
-  "name_en": "ACICONE-S ORAL SUSP. 120ML",
-  "img": "https://egyptdwa.com/uploads/drugs/acicone-s-oral-susp-120ml-58.jpg",
-  "source_url": "https://egyptdwa.com/m/58",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أسيكوني-س أورال",
-  "name_en": "ACICONE-S ORAL SUSP. 200ML (N/A)",
-  "img": "https://egyptdwa.com/uploads/drugs/acicone-s-oral-susp-200ml-61.jpg",
-  "source_url": "https://egyptdwa.com/m/61",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أسيليغت 30 فيلم كواتيد",
-  "name_en": "ACILIGHT 150MG 30 FILM COATED TAB. (CANCELLED)",
-  "img": "https://egyptdwa.com/uploads/drugs/acilight-150mg-30-film-coated-tab-cancelled-63.jpg",
-  "source_url": "https://egyptdwa.com/m/63",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أكني بينز",
-  "name_en": "ACNE BENZ TOPICAL GEL 30 GM (N/A)",
-  "img": "https://egyptdwa.com/uploads/drugs/acne-benz-topical-gel-30-gm-72.jpg",
-  "source_url": "https://egyptdwa.com/m/72",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أكرو",
-  "name_en": "ACRO CREAM 75 GM",
-  "img": "https://egyptdwa.com/uploads/drugs/acro-cream-75-gm-92.jpg",
-  "source_url": "https://egyptdwa.com/m/92",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أكت هاير",
-  "name_en": "ACT HAIR SHAMPOO 125 ML",
-  "img": "https://egyptdwa.com/uploads/drugs/act-hair-shampoo-125-ml-94.jpg",
-  "source_url": "https://egyptdwa.com/m/94",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أكتيفي هاير",
-  "name_en": "ACTIVE HAIR SHAMPOO 250 ML",
-  "img": "https://egyptdwa.com/uploads/drugs/active-hair-shampoo-250-ml-111.jpg",
-  "source_url": "https://egyptdwa.com/m/111",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أكوكورت",
-  "name_en": "ACUCORT CREAM 60 GM",
-  "img": "https://egyptdwa.com/uploads/drugs/acucort-cream-60-gm-127.jpg",
-  "source_url": "https://egyptdwa.com/m/127",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أسيكلوفير 3% إيي",
-  "name_en": "ACYCLOVIR 3% EYE OINT. 5 GM (N/A)",
-  "img": "https://egyptdwa.com/uploads/drugs/acyclovir-3-eye-oint-5-gm-135.jpg",
-  "source_url": "https://egyptdwa.com/m/135",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أدكوسيتيني 1%",
-  "name_en": "ADCOCETINE 1% OINT. 15 GM",
-  "img": "https://egyptdwa.com/uploads/drugs/adcocetine-1-oint-15-gm-149.jpg",
-  "source_url": "https://egyptdwa.com/m/149",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أدكوبانتين 5%",
-  "name_en": "ADCOPANTIN 5% TOPICAL CREAM 20 GM",
-  "img": "https://egyptdwa.com/uploads/drugs/adcopantin-5-topical-cream-20-gm-155.jpg",
-  "source_url": "https://egyptdwa.com/m/155",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أدكوبانتين 5%",
-  "name_en": "ADCOPANTIN 5% TOPICAL CREAM 40 GM",
-  "img": "https://egyptdwa.com/uploads/drugs/adcopantin-5-topical-cream-20-gm-155.jpg",
-  "source_url": "https://egyptdwa.com/m/155",
-  "reason": "visual_reject_wrong_pack"
- },
- {
-  "name_ar": "أدكوستيجميني",
-  "name_en": "ADCOSTIGMINE 5 MG 20 TAB.",
-  "img": "https://egyptdwa.com/uploads/drugs/adcostigmine-5-mg-20-tab-156.jpg",
-  "source_url": "https://egyptdwa.com/m/156",
+  "name_ar": "أوكوكاربيني 4% إيي",
+  "name_en": "OCUCARPINE 4% EYE DROPS 10 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ocucarpine-2-eye-drops-10ml-9142.jpg",
+  "source_url": "https://egyptdwa.com/m/9142",
   "reason": "visual_reject_wrong_pack"
  },
  {
@@ -1208,6 +1096,370 @@
   "name_en": "GYNOCONAZOL 0.4% VAGINAL CREAM 30 GM",
   "img": "https://egyptdwa.com/uploads/drugs/gynoconazol-0-8-vaginal-cream-30g-5810.jpg",
   "source_url": "https://egyptdwa.com/m/5810",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أنوسان",
+  "name_en": "ANAUSAN 120ML SYRUP",
+  "img": "https://egyptdwa.com/uploads/drugs/anausan-120ml-syrup-723.jpg",
+  "source_url": "https://egyptdwa.com/m/723",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أبي-كاري",
+  "name_en": "API-CARE CREAM 25 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/api-care-cream-25-gm-852.jpg",
+  "source_url": "https://egyptdwa.com/m/852",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أروزولي",
+  "name_en": "AROZOLE 100 MG 14 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/arozole-100mg-14-cap-960.jpg",
+  "source_url": "https://egyptdwa.com/m/960",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أتميسيبيا",
+  "name_en": "ATMECIPIA 10 MG 20 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/atmecipia-10-mg-20-f-c-tab-1078.jpg",
+  "source_url": "https://egyptdwa.com/m/1078",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كابو ماسساجي",
+  "name_en": "CAPO MASSAGE CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/capo-massage-cream-50-gm-1096.jpg",
+  "source_url": "https://egyptdwa.com/m/1096",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيبيتو / أورال",
+  "name_en": "BEBETO 4 GM/100 ML ORAL DROPS 30 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/bebeto-4-mg-100ml-oral-drops-1338.jpg",
+  "source_url": "https://egyptdwa.com/m/1338",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتاسيني",
+  "name_en": "BETASINE 8 MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/betasine-8-mg-10-tab-1457.jpg",
+  "source_url": "https://egyptdwa.com/m/1457",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوفليكس ماسساجي",
+  "name_en": "BIOFLEX MASSAGE CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/bioflex-60g-massage-cream-1542.jpg",
+  "source_url": "https://egyptdwa.com/m/1542",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوجينتاسين 0.1% توب",
+  "name_en": "BIOGENTACIN  0.1% TOP. CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/biogentacin-0-1-top-15-mg-cream-1544.jpg",
+  "source_url": "https://egyptdwa.com/m/1544",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيسوبيتا",
+  "name_en": "BISOBETA 5MG 20 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/bisobeta-5mg-10-tab-1593.jpg",
+  "source_url": "https://egyptdwa.com/m/1593",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بريكانيل",
+  "name_en": "BRICANYL 2.5 MG 20 TABS.(CANCELLED)",
+  "img": "https://egyptdwa.com/uploads/drugs/bricanyl-2-5mg-20-tab-1712.jpg",
+  "source_url": "https://egyptdwa.com/m/1712",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "برونتشوتيرول",
+  "name_en": "BRONCHOTEROL SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/bronchoterol-2mg-120ml-syrup-1749.jpg",
+  "source_url": "https://egyptdwa.com/m/1749",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كالاميني 15%",
+  "name_en": "CALAMINE 15% LOTION 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/calamine-120-ml-lotion-1848.jpg",
+  "source_url": "https://egyptdwa.com/m/1848",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كارديوتيميدي",
+  "name_en": "CARDIOTIMIDE 20MG 20 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/cardiotimide-20-mg-20-tab-2069.jpg",
+  "source_url": "https://egyptdwa.com/m/2069",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كارفيلوك 20 سكوريد",
+  "name_en": "CARVILOC 25MG 20 SCORED TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/carviloc-25-mg-20-scored-tab-2133.jpg",
+  "source_url": "https://egyptdwa.com/m/2133",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "سيفيكس",
+  "name_en": "CEFIX 1000MG 8 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/cefix-1000mg-8-tab-2235.jpg",
+  "source_url": "https://egyptdwa.com/m/2235",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "سيفرازون",
+  "name_en": "CEFRAZON 1GM VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/cefrazon-1gm-vial-2274.jpg",
+  "source_url": "https://egyptdwa.com/m/2274",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "سيفادرول /",
+  "name_en": "CEPHADROL 125 MG/5 ML SUSP. 60 ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/cephadrol-125-mg-5-ml-susp-60-ml-2354.jpg",
+  "source_url": "https://egyptdwa.com/m/2354",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "سيروكسيم",
+  "name_en": "CEROXIM 500MG 10 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/ceroxim-500-mg-10-tab-2418.jpg",
+  "source_url": "https://egyptdwa.com/m/2418",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "تشوليليسيس",
+  "name_en": "CHOLILYSIS 10MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/cholilysis-10-mg-10-tab-2523.jpg",
+  "source_url": "https://egyptdwa.com/m/2523",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونفوليكس /مل أورال",
+  "name_en": "CONVULEX 300MG/ML ORAL DROPS 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/convulex-300mg-ml-oral-drops-100ml-3032.jpg",
+  "source_url": "https://egyptdwa.com/m/3032",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كورتيكوفوسيديك",
+  "name_en": "CORTICOFUSIDIC TOPICAL CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/corticofusidic-topical-cream-30-gm-3072.jpg",
+  "source_url": "https://egyptdwa.com/m/3072",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوغ كوت /",
+  "name_en": "COUGH CUT 7.5 MG/5 ML SYRUP 100ML",
+  "img": "https://egyptdwa.com/uploads/drugs/cough-cut-100ml-syrup-3102.jpg",
+  "source_url": "https://egyptdwa.com/m/3102",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أ1",
+  "name_en": "A1 CREAM 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/a1-cream-100-gm-7.jpg",
+  "source_url": "https://egyptdwa.com/m/7",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أبيفاك /مل",
+  "name_en": "ABEVAC 1MG/ML VIAL",
+  "img": "https://egyptdwa.com/uploads/drugs/abevac-1mg-ml-vial-11.jpg",
+  "source_url": "https://egyptdwa.com/m/11",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أبيلاكسيني 5 إنفانتيلي سوبب",
+  "name_en": "ABILAXINE 5MG 5 INFANTILE SUPP.",
+  "img": "https://egyptdwa.com/uploads/drugs/abilaxine-5mg-5-infantile-supp-16.jpg",
+  "source_url": "https://egyptdwa.com/m/16",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أبرامموني /مل",
+  "name_en": "ABRAMMUNE 100MG/ML SYRUP(N/A YET)",
+  "img": "https://egyptdwa.com/uploads/drugs/abrammune-100mg-ml-syrup-n-a-yet-31.jpg",
+  "source_url": "https://egyptdwa.com/m/31",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أبرامموني",
+  "name_en": "ABRAMMUNE 25 MG 10 CAPS.(N/A YET)",
+  "img": "https://egyptdwa.com/uploads/drugs/abrammune-25-mg-10-caps-n-a-yet-32.jpg",
+  "source_url": "https://egyptdwa.com/m/32",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أسيتابروفين",
+  "name_en": "ACETAPROFEN 100ML SUSP.",
+  "img": "https://egyptdwa.com/uploads/drugs/acetaprofen-100ml-susp-44.jpg",
+  "source_url": "https://egyptdwa.com/m/44",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أسيتورفان إنفانت أورال ساتشيتس",
+  "name_en": "ACETORPHAN INFANT 10MG ORAL SACHETS",
+  "img": "https://egyptdwa.com/uploads/drugs/acetorphan-infant-10mg-oral-sachets-48.jpg",
+  "source_url": "https://egyptdwa.com/m/48",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أسيكوني-س أورال",
+  "name_en": "ACICONE-S ORAL SUSP. 120ML",
+  "img": "https://egyptdwa.com/uploads/drugs/acicone-s-oral-susp-120ml-58.jpg",
+  "source_url": "https://egyptdwa.com/m/58",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أسيليغت 30 فيلم كواتيد",
+  "name_en": "ACILIGHT 150MG 30 FILM COATED TAB. (CANCELLED)",
+  "img": "https://egyptdwa.com/uploads/drugs/acilight-150mg-30-film-coated-tab-cancelled-63.jpg",
+  "source_url": "https://egyptdwa.com/m/63",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أكني بينز",
+  "name_en": "ACNE BENZ TOPICAL GEL 30 GM (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/acne-benz-topical-gel-30-gm-72.jpg",
+  "source_url": "https://egyptdwa.com/m/72",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أكت هاير",
+  "name_en": "ACT HAIR SHAMPOO 125 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/act-hair-shampoo-125-ml-94.jpg",
+  "source_url": "https://egyptdwa.com/m/94",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أكتيفي هاير",
+  "name_en": "ACTIVE HAIR SHAMPOO 250 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/active-hair-shampoo-250-ml-111.jpg",
+  "source_url": "https://egyptdwa.com/m/111",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أكوكورت",
+  "name_en": "ACUCORT CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/acucort-cream-60-gm-127.jpg",
+  "source_url": "https://egyptdwa.com/m/127",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أسيكلوفير 3% إيي",
+  "name_en": "ACYCLOVIR 3% EYE OINT. 5 GM (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/acyclovir-3-eye-oint-5-gm-135.jpg",
+  "source_url": "https://egyptdwa.com/m/135",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أدكوسيتيني 1%",
+  "name_en": "ADCOCETINE 1% OINT. 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/adcocetine-1-oint-15-gm-149.jpg",
+  "source_url": "https://egyptdwa.com/m/149",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألامبوفيني /",
+  "name_en": "ALAMBUPHINE 20MG/2ML 5 AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/alambuphine-20mg-2ml-5-amp-244.jpg",
+  "source_url": "https://egyptdwa.com/m/244",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ليميتليسس فيتامين ك",
+  "name_en": "LIMITLESS VITAMIN C 500 MG 20 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/limitless-vitamin-c-500-mg-20-tabs-263.jpg",
+  "source_url": "https://egyptdwa.com/m/263",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألكوفان 2.5%",
+  "name_en": "ALCOFAN 2.5% GEL 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/alcofan-2-5-gel-30-gm-264.jpg",
+  "source_url": "https://egyptdwa.com/m/264",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أريبيبراكاري",
+  "name_en": "ARIPIPRACARE 10 MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/aripipracare-10mg-30-tab-273.jpg",
+  "source_url": "https://egyptdwa.com/m/273",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "سيناكالسيت",
+  "name_en": "CINACALCET 60 MG 10 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/cinacalcet-60mg-10-tab-274.jpg",
+  "source_url": "https://egyptdwa.com/m/274",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألينديكس",
+  "name_en": "ALENDEX 10MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/alendex-10mg-10-tab-282.jpg",
+  "source_url": "https://egyptdwa.com/m/282",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أليكس-بانثين",
+  "name_en": "ALEX-PANTHEN CREAM 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/alex-panthen-cream-20-gm-307.jpg",
+  "source_url": "https://egyptdwa.com/m/307",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألفاسكين",
+  "name_en": "ALFASKIN CREAM 50 GM (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/alfaskin-cream-50-gm-309.jpg",
+  "source_url": "https://egyptdwa.com/m/309",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألليرجينا",
+  "name_en": "ALLERGYNA 120MG 10 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/allergyna-120mg-10-tab-397.jpg",
+  "source_url": "https://egyptdwa.com/m/397",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألوريد",
+  "name_en": "ALOREED OINT. 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/aloreed-20g-ointment-418.jpg",
+  "source_url": "https://egyptdwa.com/m/418",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألفا فريش",
+  "name_en": "ALPHA FRESH 2GM 20 SACHETS",
+  "img": "https://egyptdwa.com/uploads/drugs/alpha-fresh-2gm-20-sachets-424.jpg",
+  "source_url": "https://egyptdwa.com/m/424",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "ألفيولين-ب",
+  "name_en": "ALVEOLIN-P SYRUP 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/alveolin-p-100ml-syrup-459.jpg",
+  "source_url": "https://egyptdwa.com/m/459",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أممونياتيد ميركوري 5%",
+  "name_en": "AMMONIATED MERCURY 5% OINT. 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/ammoniated-mercury-5-30-gm-oint-599.jpg",
+  "source_url": "https://egyptdwa.com/m/599",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "أموستيجميني",
+  "name_en": "AMOSTIGMINE 15 MG 20 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/amostigmine-15-mg-20-tab-621.jpg",
+  "source_url": "https://egyptdwa.com/m/621",
   "reason": "visual_reject_wrong_pack"
  }
 ]
