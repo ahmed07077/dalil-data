@@ -1722,6 +1722,97 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
+  "name_ar": "بيتابالانسي",
+  "name_en": "BETABALANCE 24 MG 30 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/betabalance-24-mg-30-tab-15103.jpg",
+  "source_url": "https://egyptdwa.com/m/15103",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتاكور",
+  "name_en": "BETACOR 80MG 30 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/betacor-80mg-30-tab-15106.jpg",
+  "source_url": "https://egyptdwa.com/m/15106",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "سيمفاستاكاري 10/",
+  "name_en": "SIMVASTACARE 10/40 MG 21 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/simvastacare-10-40-mg-21-tab-15120.jpg",
+  "source_url": "https://egyptdwa.com/m/15120",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتاسوتال",
+  "name_en": "BETASOTAL 80 MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/betasotal-80-mg-10-tablets-15146.jpg",
+  "source_url": "https://egyptdwa.com/m/15146",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتافيدوني 10% أنتيسيبتيك",
+  "name_en": "BETAVIDONE 10% ANTISEPTIC TOPICAL OINT.",
+  "img": "https://egyptdwa.com/uploads/drugs/betavidone-10-antiseptic-topical-oint-15157.jpg",
+  "source_url": "https://egyptdwa.com/m/15157",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتافيدوني /",
+  "name_en": "BETAVIDONE 7.5GM/100ML SHAMPOO",
+  "img": "https://egyptdwa.com/uploads/drugs/betavidone-7-5gm-100ml-shampoo-15161.jpg",
+  "source_url": "https://egyptdwa.com/m/15161",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتينفاك 0.5%",
+  "name_en": "BETENVAC 0.5% SYRUP 100ML",
+  "img": "https://egyptdwa.com/uploads/drugs/betenvac-0-5-syrup-100ml-15164.jpg",
+  "source_url": "https://egyptdwa.com/m/15164",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتوما /مل إيي",
+  "name_en": "BETOMA 5MG/ML EYE DROPS 5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/betoma-5mg-ml-eye-drops-5-ml-15177.jpg",
+  "source_url": "https://egyptdwa.com/m/15177",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتوكسول /مل إيي",
+  "name_en": "BETOXOL 5MG/ML EYE DROPS",
+  "img": "https://egyptdwa.com/uploads/drugs/betoxol-5mg-ml-eye-drops-15180.jpg",
+  "source_url": "https://egyptdwa.com/m/15180",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيجاستوس",
+  "name_en": "BIGASTUS 1.25 MG 7 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/bigastus-1-25-mg-7-tab-15189.jpg",
+  "source_url": "https://egyptdwa.com/m/15189",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيجوانيللي جينايكولوجيكال + كاننولا",
+  "name_en": "BIGUANELLE GYNAECOLOGICAL SOLUTION 100 ML+VAGINAL CANNULA",
+  "img": "https://egyptdwa.com/uploads/drugs/biguanelle-gynaecological-solution-100-ml-vaginal-cannula-15190.jpg",
+  "source_url": "https://egyptdwa.com/m/15190",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيلهارزيني",
+  "name_en": "BILHARZINE 600MG 4 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/bilharzine-600mg-4-f-c-tab-15194.jpg",
+  "source_url": "https://egyptdwa.com/m/15194",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيو ماسس ماسساجي",
+  "name_en": "BIO MASS MASSAGE CREAM 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/bio-mass-massage-cream-100-gm-15226.jpg",
+  "source_url": "https://egyptdwa.com/m/15226",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
   "name_ar": "أنوسان",
   "name_en": "ANAUSAN 120ML SYRUP",
   "img": "https://egyptdwa.com/uploads/drugs/anausan-120ml-syrup-723.jpg",
@@ -2643,6 +2734,83 @@
   "name_en": "ONCODOX 10 MG VIAL",
   "img": "https://egyptdwa.com/uploads/drugs/oncodox-10-mg-1-vial-9244.jpg",
   "source_url": "https://egyptdwa.com/m/9244",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوكارديس هكت 80/",
+  "name_en": "BIOCARDIS HCT 80/12.5 MG 20 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/biocardis-hct-80-12-5-mg-20-tab-15253.jpg",
+  "source_url": "https://egyptdwa.com/m/15253",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيورازو",
+  "name_en": "BIORAZO 20MG 7 CAPS. (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/biorazo-20mg-7-caps-15296.jpg",
+  "source_url": "https://egyptdwa.com/m/15296",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوريليكسيت",
+  "name_en": "BIORELIXIT SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/biorelixit-syrup-120-ml-15298.jpg",
+  "source_url": "https://egyptdwa.com/m/15298",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوسيرتازول 2% توب",
+  "name_en": "BIOSERTAZOL 2% TOP. CREAM 30 GM",
+  "img": "https://egyptdwa.com/assets/img/drug.svg",
+  "source_url": "https://egyptdwa.com/m/15299",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيو-تيتش",
+  "name_en": "BIO-TECH 10 SACHETS 330 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/bio-tech-10-sachets-330-gm-15301.jpg",
+  "source_url": "https://egyptdwa.com/m/15301",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوتيكافلوكس",
+  "name_en": "BIOTICAFLOX 500 MG 7 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/bioticaflox-500-mg-7-f-c-tabs-15307.jpg",
+  "source_url": "https://egyptdwa.com/m/15307",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوفاللي سوثينج",
+  "name_en": "BIOVALLEY SOOTHING CREAM 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/biovalley-soothing-cream-100-gm-15317.jpg",
+  "source_url": "https://egyptdwa.com/m/15317",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيسوكارد بلوس 10/",
+  "name_en": "BISOCARD PLUS 10/6.25MG 30 F.C.TAB",
+  "img": "https://egyptdwa.com/uploads/drugs/bisocard-plus-10-6-25mg-30-f-c-tab-15337.jpg",
+  "source_url": "https://egyptdwa.com/m/15337",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيسوبرول",
+  "name_en": "BISOPROL 5 MG 20 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/bisoprol-5-mg-20-f-c-tab-15347.jpg",
+  "source_url": "https://egyptdwa.com/m/15347",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بلانتشي",
+  "name_en": "BLANCHE CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/blanche-cream-60-gm-15359.jpg",
+  "source_url": "https://egyptdwa.com/m/15359",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بليفير",
+  "name_en": "BLEFIR CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/blefir-cream-50-gm-15365.jpg",
+  "source_url": "https://egyptdwa.com/m/15365",
   "reason": "visual_reject_wrong_pack"
  },
  {
