@@ -1561,6 +1561,62 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
+  "name_ar": "بالميكس",
+  "name_en": "BALMEX CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/balmex-cream-50-gm-14894.jpg",
+  "source_url": "https://egyptdwa.com/m/14894",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بالسام فرويتي فلافور",
+  "name_en": "BALSAM FRUITY FLAVOUR SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/balsam-fruity-flavour-syrup-120-ml-14897.jpg",
+  "source_url": "https://egyptdwa.com/m/14897",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بامبوتيرول",
+  "name_en": "BAMBUTEROL 20 MG 10 TABS",
+  "img": "https://egyptdwa.com/uploads/drugs/bambuterol-20-mg-10-tabs-14904.jpg",
+  "source_url": "https://egyptdwa.com/m/14904",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بومالجيني",
+  "name_en": "BAUMALGINE OINT. 20 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/baumalgine-oint-20-gm-14940.jpg",
+  "source_url": "https://egyptdwa.com/m/14940",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيوتي",
+  "name_en": "BEAUTY GEL 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/beauty-gel-30-gm-14948.jpg",
+  "source_url": "https://egyptdwa.com/m/14948",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيكال",
+  "name_en": "BECAL CREAM 40 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/becal-cream-40-gm-14963.jpg",
+  "source_url": "https://egyptdwa.com/m/14963",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيدريفيدا / بد. أورال",
+  "name_en": "BEDREVIDA 250MG/5ML PD. FOR ORAL SUSP. 60 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/bedrevida-250mg-5ml-pd-for-oral-susp-60-ml-14977.jpg",
+  "source_url": "https://egyptdwa.com/m/14977",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيجاكسين",
+  "name_en": "BEEJAXIN 600 MG 30 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/beejaxin-600-mg-30-caps-14984.jpg",
+  "source_url": "https://egyptdwa.com/m/14984",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
   "name_ar": "أمريكارنيتيني",
   "name_en": "AMRICARNITINE 300MG 20 F.C. TAB.",
   "img": "https://egyptdwa.com/uploads/drugs/amricarnitine-300mg-20-f-c-tab-14065.jpg",
@@ -2895,6 +2951,83 @@
   "name_en": "APHROFEMINE 100 MG 30 F.C. TABS.",
   "img": "https://egyptdwa.com/uploads/drugs/aphrofemine-100-mg-30-f-c-tabs-14290.jpg",
   "source_url": "https://egyptdwa.com/m/14290",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيفاست ماسساجي",
+  "name_en": "BEFAST MASSAGE CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/befast-massage-cream-50-gm-15042.jpg",
+  "source_url": "https://egyptdwa.com/m/15042",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بين تين",
+  "name_en": "BEN TEN TOPICAL LOTION 60 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/ben-ten-topical-lotion-60-ml-15055.jpg",
+  "source_url": "https://egyptdwa.com/m/15055",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينوسينسي",
+  "name_en": "BENOSENSE GEL 50 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/benosense-gel-50-ml-15072.jpg",
+  "source_url": "https://egyptdwa.com/m/15072",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بينبروستيكس",
+  "name_en": "BENPROSTEX 10MG S.R.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/benprostex-10mg-s-r-tab-15074.jpg",
+  "source_url": "https://egyptdwa.com/m/15074",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيني",
+  "name_en": "BENY CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/beny-cream-50-gm-15075.jpg",
+  "source_url": "https://egyptdwa.com/m/15075",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيربيريل-ن 0.05% إيي",
+  "name_en": "BERBERIL-N 0.05% EYE DROPS 10 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/berberil-n-0-05-eye-drops-10-ml-15088.jpg",
+  "source_url": "https://egyptdwa.com/m/15088",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيريجلوبين ب /مل",
+  "name_en": "BERIGLOBIN P 160MG/ML I.M.AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/beriglobin-p-160mg-ml-i-m-amp-15091.jpg",
+  "source_url": "https://egyptdwa.com/m/15091",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيسلينا",
+  "name_en": "BESLENA CREAM 120 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/beslena-cream-120-gm-15097.jpg",
+  "source_url": "https://egyptdwa.com/m/15097",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيسترا تيتش",
+  "name_en": "BESTRA TECH SYRUP 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/bestra-tech-syrup-120-ml-15098.jpg",
+  "source_url": "https://egyptdwa.com/m/15098",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتا كاروتيني فورتي",
+  "name_en": "BETA CAROTENE FORTE 15MG 20 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/beta-carotene-forte-15mg-20-caps-15100.jpg",
+  "source_url": "https://egyptdwa.com/m/15100",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيتا سيا سانيتيزير",
+  "name_en": "BETA SEA SANITIZER SPRAY 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/beta-sea-sanitizer-spray-100-ml-15101.jpg",
+  "source_url": "https://egyptdwa.com/m/15101",
   "reason": "visual_reject_wrong_pack"
  },
  {
