@@ -1813,6 +1813,111 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
+  "name_ar": "برونكال س.ر",
+  "name_en": "BRONCAL 4MG S.R. 20 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/broncal-4mg-s-r-20-caps-15510.jpg",
+  "source_url": "https://egyptdwa.com/m/15510",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بروبام",
+  "name_en": "BROPAM 3MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/bropam-3mg-10-tab-15535.jpg",
+  "source_url": "https://egyptdwa.com/m/15535",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بروفيمول-ن",
+  "name_en": "BRUFEMOL-N SUSP. 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/brufemol-n-susp-120-ml-15539.jpg",
+  "source_url": "https://egyptdwa.com/m/15539",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بوسباليكس",
+  "name_en": "BUSPALEX 15 MG 24 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/buspalex-15mg-24-tabs-15577.jpg",
+  "source_url": "https://egyptdwa.com/m/15577",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بوتوكونيل 2%",
+  "name_en": "BUTOCONIL 2% VAGINAL CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/butoconil-2-vaginal-cream-15-gm-15587.jpg",
+  "source_url": "https://egyptdwa.com/m/15587",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بوتتيرفلي إنتيماتي",
+  "name_en": "BUTTERFLY INTIMATE GEL 50 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/butterfly-intimate-gel-50-ml-15588.jpg",
+  "source_url": "https://egyptdwa.com/m/15588",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بيي-دان هاير",
+  "name_en": "BYE-DAN HAIR SHAMPOO 250 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/bye-dan-hair-shampoo-250-ml-15590.jpg",
+  "source_url": "https://egyptdwa.com/m/15590",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كادويت 5/",
+  "name_en": "CADUET 5/10MG 7 F.C. TAB (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/caduet-10-10-mg-7-f-c-tab-15602.jpg",
+  "source_url": "https://egyptdwa.com/m/15602",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كاففاينوسبيري /مل",
+  "name_en": "CAFFEINOSPIRE 10MG/ML I.V VIAL 3ML",
+  "img": "https://egyptdwa.com/uploads/drugs/caffeinospire-20mg-ml-i-v-3ml-vial-15613.jpg",
+  "source_url": "https://egyptdwa.com/m/15613",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كالاميني بلوس",
+  "name_en": "CALAMINE PLUS LOTION 125 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/calamine-plus-lotion-125-ml-15617.jpg",
+  "source_url": "https://egyptdwa.com/m/15617",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كالسي-كال",
+  "name_en": "CALCI-CAL SYRUP 120 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/calci-cal-syrup-120-gm-15627.jpg",
+  "source_url": "https://egyptdwa.com/m/15627",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كالسيدول",
+  "name_en": "CALCIDOL 0.25 MCG 30 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/calcidol-0-25-mcg-30-caps-15635.jpg",
+  "source_url": "https://egyptdwa.com/m/15635",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كالسيماتي فورت",
+  "name_en": "CALCIMATE FORT 1200 MG 20 TABS.(N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/calcimate-fort-1200mg-20-tab-15646.jpg",
+  "source_url": "https://egyptdwa.com/m/15646",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كالسيماكس",
+  "name_en": "CALCIMAX 600 MG 30 F.C.TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/calcimax-600-mg-30-f-c-tabs-15647.jpg",
+  "source_url": "https://egyptdwa.com/m/15647",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كالسي-أوست",
+  "name_en": "CALCI-OST 2 GM 7 SACHETS (CANCELLED)",
+  "img": "https://egyptdwa.com/uploads/drugs/calci-ost-2-gm-7-sachets-15651.jpg",
+  "source_url": "https://egyptdwa.com/m/15651",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
   "name_ar": "أنوسان",
   "name_en": "ANAUSAN 120ML SYRUP",
   "img": "https://egyptdwa.com/uploads/drugs/anausan-120ml-syrup-723.jpg",
@@ -2391,6 +2496,118 @@
   "name_en": "AETHOXYSKLEROL 3% 5 AMP. (ILLEGAL IMPORT)",
   "img": "https://egyptdwa.com/uploads/drugs/aethoxysklerol-3-5-amp-13564.jpg",
   "source_url": "https://egyptdwa.com/m/13564",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بلوبيك هاير",
+  "name_en": "BLOPIK HAIR LOTION 250 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/blopik-hair-lotion-250-ml-15388.jpg",
+  "source_url": "https://egyptdwa.com/m/15388",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بلوبريسس بلوس 8/",
+  "name_en": "BLOPRESS PLUS  8/12.5MG 28 TABS",
+  "img": "https://egyptdwa.com/uploads/drugs/blopress-plus-16-12-5-mg-28-tabs-15391.jpg",
+  "source_url": "https://egyptdwa.com/m/15391",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بلوي",
+  "name_en": "BLUE SHAMPOO 250 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/blue-shampoo-250ml-15395.jpg",
+  "source_url": "https://egyptdwa.com/m/15395",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بويلز",
+  "name_en": "BOILZ SHAMPOO 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/boilz-shampoo-120-ml-15411.jpg",
+  "source_url": "https://egyptdwa.com/m/15411",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بوناترونيل",
+  "name_en": "BONATRONIL 200 MG 10 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/bonatronil-200-mg-10-f-c-tabs-15417.jpg",
+  "source_url": "https://egyptdwa.com/m/15417",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بوني كاري",
+  "name_en": "BONE CARE 0.25 MCG 30 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/bone-care-0-25mcg-30-cap-15420.jpg",
+  "source_url": "https://egyptdwa.com/m/15420",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بونكيدي نو راش",
+  "name_en": "BONKIDY NO RASH CREAM 100 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/bonkidy-no-rash-cream-100-gm-15427.jpg",
+  "source_url": "https://egyptdwa.com/m/15427",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بونني فاسي",
+  "name_en": "BONNY FACE CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/bonny-face-cream-50-gm-15430.jpg",
+  "source_url": "https://egyptdwa.com/m/15430",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بونيبيللا",
+  "name_en": "BONYBELLA 150 MG 1 F.C. TABS. (CANCELLED)",
+  "img": "https://egyptdwa.com/uploads/drugs/bonybella-150-mg-1-f-c-tablets-15436.jpg",
+  "source_url": "https://egyptdwa.com/m/15436",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بورجافيراكس /",
+  "name_en": "BORGAVIRAX 200MG/5ML SUSP. 125 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/borgavirax-200mg-5ml-susp-125ml-15444.jpg",
+  "source_url": "https://egyptdwa.com/m/15444",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بورسينس",
+  "name_en": "BORSENS SPRAY 60 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/borsens-spray-60-ml-15447.jpg",
+  "source_url": "https://egyptdwa.com/m/15447",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بوويلوكاري 0.75% أورال",
+  "name_en": "BOWELOCARE 0.75% ORAL DROPS 15 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/bowelocare-0-75-oral-drops-15-ml-15455.jpg",
+  "source_url": "https://egyptdwa.com/m/15455",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "برافوديني 10% أنتيسيبتيك",
+  "name_en": "BRAVODINE 10% ANTISEPTIC SPRAY 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/bravodine-10-antiseptic-spray-60-ml-15467.jpg",
+  "source_url": "https://egyptdwa.com/m/15467",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بريدي",
+  "name_en": "BRIDE CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/bride-cream-60-gm-15478.jpg",
+  "source_url": "https://egyptdwa.com/m/15478",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بريمونوكوند بلوس إيي",
+  "name_en": "BRIMONOCOND PLUS  EYE DROPS 5 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/brimonocond-plus-eye-drops-5-ml-15489.jpg",
+  "source_url": "https://egyptdwa.com/m/15489",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "بريكستيارس إيي",
+  "name_en": "BRIXTEARS EYE DROPS 10 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/brixtears-eye-drops-10-ml-15499.jpg",
+  "source_url": "https://egyptdwa.com/m/15499",
   "reason": "visual_reject_wrong_pack"
  },
  {
