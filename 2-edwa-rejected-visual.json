@@ -1561,6 +1561,90 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
+  "name_ar": "كلينوسيد 1%",
+  "name_en": "CLINOCID 1% TOPICAL CREAM 30 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/clinocid-1-topical-cream-30-gm-16530.jpg",
+  "source_url": "https://egyptdwa.com/m/16530",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كليوسوني",
+  "name_en": "CLIOSONE CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/cliosone-cream-15-gm-16538.jpg",
+  "source_url": "https://egyptdwa.com/m/16538",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كلوبيتات 0.05%",
+  "name_en": "CLOBITAT 0.05% OINT. 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/clobitat-0-05-oint-15-gm-16539.jpg",
+  "source_url": "https://egyptdwa.com/m/16539",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كلوميفيرت",
+  "name_en": "CLOMIFERT 50MG 10 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/clomifert-50mg-10-tab-16545.jpg",
+  "source_url": "https://egyptdwa.com/m/16545",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كلوتريسوني",
+  "name_en": "CLOTRISONE CREAM 15 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/clotrisone-cream-15-gm-16558.jpg",
+  "source_url": "https://egyptdwa.com/m/16558",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كو- أفازير إيي",
+  "name_en": "CO- AVAZIR EYE OINT. 5 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/co-avazir-eye-oint-5-gm-16578.jpg",
+  "source_url": "https://egyptdwa.com/m/16578",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كواجوليسس",
+  "name_en": "COAGULESS 100 MG  10 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/coaguless-100-mg-10-tabs-16581.jpg",
+  "source_url": "https://egyptdwa.com/m/16581",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كواجوليسس 10 سكوريد",
+  "name_en": "COAGULESS 50 MG  10 SCORED TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/coaguless-50-mg-10-scored-tabs-16583.jpg",
+  "source_url": "https://egyptdwa.com/m/16583",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوبالامين ديبوت /مل 5",
+  "name_en": "COBALAMIN DEPOT 1000MCG/ML 5 I.M. AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/cobalamin-depot-1000mcg-ml-2-amp-i-m-16595.jpg",
+  "source_url": "https://egyptdwa.com/m/16595",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوينزيمي ك10",
+  "name_en": "COENZYME Q10 30 MG 20 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/coenzyme-q10-30-mg-20-caps-16610.jpg",
+  "source_url": "https://egyptdwa.com/m/16610",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوجيتروبيني ميسيلاتي /مل",
+  "name_en": "COGETROPINE MESYLATE 1MG/ML 5 AMP.",
+  "img": "https://egyptdwa.com/uploads/drugs/cogetropine-mesylate-1mg-ml-5-amp-16612.jpg",
+  "source_url": "https://egyptdwa.com/m/16612",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كو-إربيسارتان 300/",
+  "name_en": "CO-IRBESARTAN 300/25 MG 7 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/co-irbesartan-300-25-mg-7-f-c-tabs-16615.jpg",
+  "source_url": "https://egyptdwa.com/m/16615",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
   "name_ar": "بالميكس",
   "name_en": "BALMEX CREAM 50 GM",
   "img": "https://egyptdwa.com/uploads/drugs/balmex-cream-50-gm-14894.jpg",
@@ -3738,6 +3822,13 @@
   "reason": "visual_reject_wrong_pack"
  },
  {
+  "name_ar": "كليارتي",
+  "name_en": "CLEARTY CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/clearty-cream-50-gm-16494.jpg",
+  "source_url": "https://egyptdwa.com/m/16494",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
   "name_ar": "أندوراسيروكس . أورال",
   "name_en": "ANDORASIROX 500MG 20TABS. FOR ORAL SUSP.",
   "img": "https://egyptdwa.com/uploads/drugs/andorasirox-500mg-20tabs-for-oral-susp-14130.jpg",
@@ -4757,6 +4848,237 @@
   "name_en": "CEFOPROX 100MG 5 F.C.TAB. (N/A)",
   "img": "https://egyptdwa.com/uploads/drugs/cefoprox-100mg-5-f-c-tab-16030.jpg",
   "source_url": "https://egyptdwa.com/m/16030",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونتينتو هاير",
+  "name_en": "CONTENTO HAIR SHAMPOO 120 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/contento-hair-shampoo-120-ml-16744.jpg",
+  "source_url": "https://egyptdwa.com/m/16744",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونتيماكس /",
+  "name_en": "CONTIMAX 100MG/100ML 120ML SYRUP",
+  "img": "https://egyptdwa.com/uploads/drugs/contimax-100mg-100ml-120ml-syrup-16745.jpg",
+  "source_url": "https://egyptdwa.com/m/16745",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونتورنو ليغتينينج إيي",
+  "name_en": "CONTORNO LIGHTENING EYE CREAM 20 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/contorno-lightening-eye-cream-20-ml-16746.jpg",
+  "source_url": "https://egyptdwa.com/m/16746",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونتروبيتيك مر",
+  "name_en": "CONTROBETIC 60MG MR 30 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/controbetic-60mg-mr-30-f-c-tab-16760.jpg",
+  "source_url": "https://egyptdwa.com/m/16760",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونتروباسي-ه 10/",
+  "name_en": "CONTROPACE-H 10/25MG 20 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/contropace-h-10-25mg-20-f-c-tabs-16767.jpg",
+  "source_url": "https://egyptdwa.com/m/16767",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونتروباسي-ه 5/",
+  "name_en": "CONTROPACE-H 5/12.5MG 20 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/contropace-h-5-12-5mg-20-f-c-tabs-16768.jpg",
+  "source_url": "https://egyptdwa.com/m/16768",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونتوريني",
+  "name_en": "CONTURINE 1 MG 10 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/conturine-1-mg-10-f-c-tab-16769.jpg",
+  "source_url": "https://egyptdwa.com/m/16769",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونفاليبتيك",
+  "name_en": "CONVALIPTIC 100 MG 21 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/convaliptic-100-mg-21-f-c-tabs-16773.jpg",
+  "source_url": "https://egyptdwa.com/m/16773",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونفوجابالين",
+  "name_en": "CONVUGABALIN 150MG 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/convugabalin-150mg-10-caps-16781.jpg",
+  "source_url": "https://egyptdwa.com/m/16781",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كول",
+  "name_en": "COOL GEL 50 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/cool-gel-50-ml-16785.jpg",
+  "source_url": "https://egyptdwa.com/m/16785",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوبريماسيبت أورال",
+  "name_en": "COPRIMASEPT ORAL SUSP. 100 ML (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/coprimasept-oral-susp-100-ml-16790.jpg",
+  "source_url": "https://egyptdwa.com/m/16790",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوراج",
+  "name_en": "CORAJ CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/coraj-cream-50-gm-16791.jpg",
+  "source_url": "https://egyptdwa.com/m/16791",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوري وهيتي",
+  "name_en": "CORE WHITE CREAM 50 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/core-white-cream-50-gm-16797.jpg",
+  "source_url": "https://egyptdwa.com/m/16797",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كو-رينيتيك 20/",
+  "name_en": "CO-RENITEC 20/12.5MG 28 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/co-renitec-20-12-5mg-28-tab-16799.jpg",
+  "source_url": "https://egyptdwa.com/m/16799",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كورنيللا وومين",
+  "name_en": "CORNELLA SHAMPOO FOR WOMEN 250 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/cornella-shampoo-for-women-250-ml-16802.jpg",
+  "source_url": "https://egyptdwa.com/m/16802",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كورونولاكس س.ر",
+  "name_en": "CORONOLAX 2.5MG S.R. 10 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/coronolax-2-5mg-s-r-10-caps-16810.jpg",
+  "source_url": "https://egyptdwa.com/m/16810",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوربال مك",
+  "name_en": "CORPAL MC SHAMPOO 300 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/corpal-mc-shampoo-300-ml-16814.jpg",
+  "source_url": "https://egyptdwa.com/m/16814",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوسارنوميد",
+  "name_en": "COSARNOMID 600 MG 10 F.C. TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/cosarnomid-600-mg-10-f-c-tab-16834.jpg",
+  "source_url": "https://egyptdwa.com/m/16834",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوليستروليسس",
+  "name_en": "COLESTROLESS 500MG 30 F.C. TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/colestroless-500mg-30-f-c-tabs-16629.jpg",
+  "source_url": "https://egyptdwa.com/m/16629",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كولجيمور",
+  "name_en": "COLGIMOR 10 SACHETS 12 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/colgimor-10-sachets-12-gm-16630.jpg",
+  "source_url": "https://egyptdwa.com/m/16630",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوللاجين بيوتي ماددوكس 15 درينكابلي . كس",
+  "name_en": "COLLAGEN BEAUTY MADDOX 15 DRINKABLE AMP. X 25 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/collagen-beauty-maddox-15-drinkable-amp-x-25-ml-16642.jpg",
+  "source_url": "https://egyptdwa.com/m/16642",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوللابيت وهيتينينج",
+  "name_en": "COLLAPET WHITENING CREAM 60 GM",
+  "img": "https://egyptdwa.com/uploads/drugs/collapet-whitening-cream-60-gm-16647.jpg",
+  "source_url": "https://egyptdwa.com/m/16647",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كولوسباتوراز",
+  "name_en": "COLOSPATORAZ 135MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/colospatoraz-135mg-30-tabs-16664.jpg",
+  "source_url": "https://egyptdwa.com/m/16664",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوميدورمير",
+  "name_en": "COMEDORMIR 10MG 30 TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/comedormir-10mg-30-tab-16680.jpg",
+  "source_url": "https://egyptdwa.com/m/16680",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كومبيتشلور إيي",
+  "name_en": "COMPICHLOR EYE DROPS 10 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/compichlor-eye-drops-10-ml-16688.jpg",
+  "source_url": "https://egyptdwa.com/m/16688",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كومبليتي هاير",
+  "name_en": "COMPLETE HAIR LOTION 200 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/complete-hair-lotion-200-ml-16690.jpg",
+  "source_url": "https://egyptdwa.com/m/16690",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كومتابوني",
+  "name_en": "COMTAPONE 200 MG 30 F.C.TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/comtapone-200-mg-30-f-c-tab-16696.jpg",
+  "source_url": "https://egyptdwa.com/m/16696",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كوناتراتي 1%",
+  "name_en": "CONATRATE 1% TOPICAL CREAM 15 GM (N/A)",
+  "img": "https://egyptdwa.com/uploads/drugs/conatrate-1-topical-cream-15-gm-16700.jpg",
+  "source_url": "https://egyptdwa.com/m/16700",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونكور أملو 5/",
+  "name_en": "CONCOR AMLO 5/5 MG 30 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/concor-amlo-5-5-mg-30-tabs-16716.jpg",
+  "source_url": "https://egyptdwa.com/m/16716",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونجدوسين",
+  "name_en": "CONGDOSIN 4 MG 20 CAPS.",
+  "img": "https://egyptdwa.com/uploads/drugs/congdosin-4-mg-20-caps-16723.jpg",
+  "source_url": "https://egyptdwa.com/m/16723",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونستاكوديل 10 إنتيريك كواتيد",
+  "name_en": "CONSTACODYL 5 MG 10 ENTERIC COATED TAB.",
+  "img": "https://egyptdwa.com/uploads/drugs/constacodyl-5-mg-10-enteric-coated-tab-16734.jpg",
+  "source_url": "https://egyptdwa.com/m/16734",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونستينون",
+  "name_en": "CONSTINON 2 MG 7 TABS.",
+  "img": "https://egyptdwa.com/uploads/drugs/constinon-2-mg-7-tabs-16735.jpg",
+  "source_url": "https://egyptdwa.com/m/16735",
+  "reason": "visual_reject_wrong_pack"
+ },
+ {
+  "name_ar": "كونتاليسي 0.2%",
+  "name_en": "CONTALICE 0.2% TOPICAL LOTION 100 ML",
+  "img": "https://egyptdwa.com/uploads/drugs/contalice-0-2-topical-lotion-100-ml-16743.jpg",
+  "source_url": "https://egyptdwa.com/m/16743",
   "reason": "visual_reject_wrong_pack"
  },
  {
