@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "updated": "2026-12-05",
+ "note": "قايمة المصادر وقرار الترخيص لكل مصدر. ممنوع = نص صريح يمنع الاستخدام. allowed_attribution = سكوت + قاعدة الإسناد والإزالة عند الطلب.",
+ "sources": [
+  {
+   "source": "Vezeeta",
+   "url": "https://www.vezeeta.com/ar/Generic/TermsAndConditions",
+   "decision": "forbidden",
+   "clause": "بند 12.1(ط) يمنع spider/crawl/scrape؛ وبند 5.1–5.2: لا حق في استخدام أو نسخ أو عرض أو توزيع محتوى الموقع خارج الاستخدام العادي.",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "صيدليات لوتس (lotusonline.com)",
+   "url": "https://www.lotusonline.com/ar/terms",
+   "decision": "forbidden",
+   "clause": "«يُحظر أي استخدام لهذا الموقع أو لمحتوياته، بما في ذلك نسخها أو تخزينها كلياً أو جزئياً، لغير استخدامك الشخصي غير التجاري، دون الحصول على إذننا».",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "صيدليات دوس (doss-online.com)",
+   "url": "https://doss-online.com/ar/terms-and-conditions",
+   "decision": "forbidden",
+   "clause": "«موافقون على عدم اعادة انتاج أو استخدام أيًا من محتويات التطبيق كالنصوص، الصور أو أي محتوى مرئي آخر ... إلا في حالة حصولهم على موافقة كتابية منا».",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "صيدليات كير (care-pharmacies.com)",
+   "url": "https://www.care-pharmacies.com/terms-of-use-arabic",
+   "decision": "forbidden",
+   "clause": "«اسم كير واللوجو والنصوص والصور على الموقع ملك صيدليات كير، وممنوع نسخها من غير إذن».",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "صيدلية المصري أونلاين (almasrypharmacy.com)",
+   "url": "https://almasrypharmacy.com/terms-conditions",
+   "decision": "forbidden",
+   "clause": "بند 2.2.3: كل الحقوق في أي بيانات على التطبيق ملكهم، ولا يُسمح باستخدام البيانات أو تمكين طرف ثالث منها بدون إذن صريح.",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "فاركو (pharonline.com)",
+   "url": "https://pharonline.com/terms",
+   "decision": "forbidden",
+   "clause": "بند 5: الصور والمحتوى ملك حصري لشركة فاركو وممنوع النشر أو إعادة الاستخدام بدون إذن كتابي.",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "أمون / هيكما / GSK",
+   "url": "https://www.amoun.com",
+   "decision": "forbidden",
+   "clause": "بند 9 عند أمون + بنود الملكية الفكرية عند هيكما وGSK: ممنوع استخدام الصور أو إعادة نشرها.",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "dawaagate",
+   "url": "https://dawaagate.com",
+   "decision": "forbidden",
+   "clause": "كل المحاولات رجعت 403 — الموقع مقفول، وممنوع أي محاولة تجاوز (قرار أحمد 15:11).",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "Chefaa (chefaa.com)",
+   "url": "https://chefaa.com/eg-ar/page/terms-of-service",
+   "decision": "allowed_attribution",
+   "clause": "شروط الخدمة (نوفمبر 2022) مالهاش بند ملكية فكرية على صور المنتجات ولا منع نسخ؛ robots.txt يسمح /eg-ar/nowProduct/* ويمنع /eg-en و/*?. نستخدمها بقاعدة الإسناد + رابط الصفحة + إزالة عند الطلب.",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "EgyptDwa (egyptdwa.com)",
+   "url": "https://egyptdwa.com/terms",
+   "decision": "allowed_attribution",
+   "clause": "بند 6 (الملكية الفكرية): اسم الموقع والمحتوى المكتوب ملك egyptdwa، وأسماء الأدوية ملك أصحابها؛ الاقتباس القصير مع ذكر المصدر ورابط الصفحة مسموح. لا منع صريح للصور ولا منح صريح → قاعدة الإسناد والإزالة.",
+   "checked_at": "2026-12-05"
+  },
+  {
+   "source": "Rosheta (rosheta.com)",
+   "url": "https://www.rosheta.com",
+   "decision": "allowed_attribution",
+   "clause": "لا صفحة شروط تمنع استخدام صور المنتجات؛ robots.txt يمنع /search و/cart ولوحات الحساب فقط. نستخدمها بقاعدة الإسناد + إزالة عند الطلب.",
+   "checked_at": "2026-12-05"
+  }
+ ]
+}
