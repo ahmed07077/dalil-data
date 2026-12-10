@@ -10,13 +10,13 @@
  ],
  "patch": {
   "method": "instinct-patch-1",
-  "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.41-to-2.19.42.patch",
-  "sha256": "e8f9998194c1c1e01cd4dee04feced843af16753ab59d1951d34773ff63165bb",
-  "size": 148874,
+  "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.38-to-2.19.42.patch",
+  "sha256": "3d1b5e3a291ce25536e9f6e361bece30a7b0ceb2a36a98bd846165e8fed4277c",
+  "size": 611160,
   "from": {
-   "version": "2.19.41",
-   "sha256": "94ae8331639e0ccd4f9599fea54a536eebfe539fc04ff188e4b2ddf6c9a89304",
-   "size": 13602531
+   "version": "2.19.38",
+   "sha256": "565da4d8ca2a18c660363392bcd9fe63295ca467236cf54658d3419602773b91",
+   "size": 13598435
   },
   "to": {
    "version": "2.19.42",
