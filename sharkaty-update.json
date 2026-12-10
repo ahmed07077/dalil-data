@@ -1,29 +1,46 @@
 {
- "code": 4,
- "version": "1.3.0",
- "apk": "https://github.com/ahmed07077/dalil-data/releases/download/sharkaty-v1.3.0/sharkaty-1.3.0.apk",
- "sha256": "c17684f3f30193b3576dc2c844f52b1b199f24cd71f558a2993a1724ae34eb6b",
+ "code": 5,
+ "version": "1.3.1",
+ "apk": "https://github.com/ahmed07077/dalil-data/releases/download/sharkaty-v1.3.1/sharkaty-1.3.1.apk",
+ "sha256": "b0e7354d0b8fb3f42cfe74b82b4521b484361e44e0c8660a54f7cc88e69264f1",
  "size": 127785,
  "notes": [
-  "التحديث بقى من جوه التطبيق: بيفحص لما تفتحه، ويقولك حجم التنزيل الحقيقي قبل ما تنزّل.",
-  "بينزّل الفرق اللي يخص النسخة اللي عندك (باتش) بدل الملف كامل، ويكمّل من مكانه لو النت قطع أو قفلت التطبيق.",
-  "مفيش تسطيب من غير بصمة: أي ملف بصمته مش مطابقة بيتمسح قبل أي تسطيب.",
-  "مفيش أي نت والتطبيق مقفول: الفحص بيحصل بس لما تفتح البرنامج."
+  "إصلاح: شاشة التحديث مبقاش فيها رقم النسخة مكتوب مرتين.",
+  "إصلاح: إذن التسطيب بيتطلب قبل التنزيل، مش بعد ما الملف ينزل.",
+  "التحديث بيجي من جوه التطبيق: بيفحص لما تفتحه، ويقولك حجم التنزيل الحقيقي قبل ما تنزّل.",
+  "بينزّل الفرق اللي يخص النسخة اللي عندك، ويكمّل من مكانه لو النت قطع أو قفلت التطبيق.",
+  "مفيش تسطيب من غير بصمة: أي ملف بصمته مش مطابقة بيتمسح قبل أي تسطيب."
  ],
  "patches": [
   {
    "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/sharkaty-v1.3.0/sharkaty-1.2.0-to-1.3.0.patch",
-   "sha256": "00779c58581ac4701ca22f4ee87a0c8bee7a739a8ff49f775d2f76f6f5166191",
-   "size": 61329,
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/sharkaty-v1.3.1/patch-1.3.0-to-1.3.1.patch",
+   "sha256": "6f341d2fe0fa7873b2a4342418a1a05d501454e365676db822283b6b3478cc8b",
+   "size": 28769,
+   "from": {
+    "version": "1.3.0",
+    "sha256": "c17684f3f30193b3576dc2c844f52b1b199f24cd71f558a2993a1724ae34eb6b",
+    "size": 127785
+   },
+   "to": {
+    "version": "1.3.1",
+    "sha256": "b0e7354d0b8fb3f42cfe74b82b4521b484361e44e0c8660a54f7cc88e69264f1",
+    "size": 127785
+   }
+  },
+  {
+   "method": "instinct-patch-1",
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/sharkaty-v1.3.1/patch-1.2.0-to-1.3.1.patch",
+   "sha256": "d8ff56a65f8a4b2600e475c9b4cef764293fe8e73e59323589e60de7cb7504ef",
+   "size": 61833,
    "from": {
     "version": "1.2.0",
     "sha256": "3d6962a99cdee2a0b783dfe6e35c7ec0ca1ba81e4641ebd7ecd4e88b9bc77648",
     "size": 107305
    },
    "to": {
-    "version": "1.3.0",
-    "sha256": "c17684f3f30193b3576dc2c844f52b1b199f24cd71f558a2993a1724ae34eb6b",
+    "version": "1.3.1",
+    "sha256": "b0e7354d0b8fb3f42cfe74b82b4521b484361e44e0c8660a54f7cc88e69264f1",
     "size": 127785
    }
   }
