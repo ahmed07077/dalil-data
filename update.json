@@ -1,26 +1,26 @@
 {
- "code": 141,
- "version": "2.19.41",
- "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.41.apk",
- "sha256": "94ae8331639e0ccd4f9599fea54a536eebfe539fc04ff188e4b2ddf6c9a89304",
+ "code": 142,
+ "version": "2.19.42",
+ "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.42.apk",
+ "sha256": "b8df12460075b40f6eb0a7ee92f5991d2a80b4020ff22413654a869fcbdfc1cd",
  "size": 13602531,
  "notes": [
-  "لو ملف التحديث الأساسي مش راجع، التطبيق مابقاش يقول «إنت على أحدث نسخة» من نسخة احتياطية ممكن تكون قديمة. بيقول «مش قادر أشوف التحديث دلوقتي»، وبيحاول تاني في أول فتحة جاية.",
-  "بعد ما التحديث يتسطّب، التطبيق بيمسح كل ملفات التحديث المؤقتة — الباتش والنسخة الكاملة والمدمجة — وبيقولك المساحة اللي رجعت. ولو التسطيب ماتمّش، بيمسحها برضه ويقولك بصراحة."
+  "عنوان شاشة الأعشاب بقى أمين: بمصدر طبي لللي عنده مرجع، واللي ماعندوش بنقوله صريح — بدل «بمصدر لكل حاجة».",
+  "رسالة «محتاج واي فاي» بقت تدلّك على مكان الإعداد بالظبط: الإعدادات ← عن التطبيق."
  ],
  "patch": {
   "method": "instinct-patch-1",
-  "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.40-to-2.19.41.patch",
-  "sha256": "1c8afe29ff0f24ac9fde14b177ae49a219a44970289e7814e81e2cb23b9e085a",
-  "size": 463734,
+  "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.41-to-2.19.42.patch",
+  "sha256": "e8f9998194c1c1e01cd4dee04feced843af16753ab59d1951d34773ff63165bb",
+  "size": 148874,
   "from": {
-   "version": "2.19.40",
-   "sha256": "7f94f01a4f1e8b89289ddba2272a8458ff1d7e64111c270d4600f14f75fb461f",
-   "size": 13598435
-  },
-  "to": {
    "version": "2.19.41",
    "sha256": "94ae8331639e0ccd4f9599fea54a536eebfe539fc04ff188e4b2ddf6c9a89304",
+   "size": 13602531
+  },
+  "to": {
+   "version": "2.19.42",
+   "sha256": "b8df12460075b40f6eb0a7ee92f5991d2a80b4020ff22413654a869fcbdfc1cd",
    "size": 13602531
   }
  }
