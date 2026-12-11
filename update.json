@@ -1,11 +1,11 @@
 {
- "code": 161,
- "version": "2.19.61",
+ "code": 162,
+ "version": "2.19.62",
  "package": "com.alawadi.dalilmisr",
- "size": 15052596,
- "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c",
- "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.61.apk",
- "notes": "مسار التحديث اتصلّح من أصله: التطبيق بقى بيسلّم ملف التسطيب للمسطّب بمنح صريح للـURI، فدوسة «حدّث» بقت بتسطّب فعلًا حتى بعد تركيب نضيف بدل ما تقول خلص وتفضل على النسخة القديمة.\nقبل ما ينزّل أي حاجة بيتأكد إن أندرويد سامح له يثبّت تحديثات، ولو الإذن مقفول بيقولك ويفتحلك الإعدادات بالظبط وبيكمّل لوحده لما ترجع.\nبعد تسطيب ناجح شاشة التحديث بتقول إن التحديث تم، بدل رسالة قديمة «التسطيب ماتمّش».",
+ "size": 15060788,
+ "sha256": "1abbbd255c50506fc0b8cc6c42ec5564f1c6a5c61bf7a24059963c16ccc0063f",
+ "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.62.apk",
+ "notes": "التنزيل بقى بأربع اتصالات في نفس الوقت، والصوت والفيديو بينزلوا مع بعض، والسرعة بتظهر وإنت بتنزّل.\nشاشة التنزيل بقت قايمة فيها صورة الفيديو وقسم موسيقى وقسم فيديو وحجم كل اختيار بالميجا واختيار مقترح، والأقسام بقت أيقونات، وفيديوهات فيسبوك المنشورة للعامة بتنزّل.",
  "patches": [
   {
    "method": "instinct-patch-1",
@@ -14,13 +14,13 @@
     "sha256": "eaa8a20edde82229eeb2eb75d04570762d70105e833ac3c04965a8f9c0b6f2bd"
    },
    "to": {
-    "code": 161,
-    "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c"
+    "code": 162,
+    "sha256": "1abbbd255c50506fc0b8cc6c42ec5564f1c6a5c61bf7a24059963c16ccc0063f"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.147-to-2.19.61.patch",
-   "name": "rafiq-2.19.147-to-2.19.61.patch",
-   "size": 1391785,
-   "sha256": "b6669ec4517ed172ecfff400c39419001af07cfcecbb337fe387e419be56ac93"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.147-to-2.19.62.patch",
+   "name": "rafiq-2.19.147-to-2.19.62.patch",
+   "size": 1401740,
+   "sha256": "e59ba7e096eda96ed030fda07045496ad0b14fd28ccf140ee514e2b30980a485"
   },
   {
    "method": "instinct-patch-1",
@@ -29,13 +29,13 @@
     "sha256": "a6770b882d17089198048ee1f248e8b04e24559cafbd251197fb62800a11cf5f"
    },
    "to": {
-    "code": 161,
-    "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c"
+    "code": 162,
+    "sha256": "1abbbd255c50506fc0b8cc6c42ec5564f1c6a5c61bf7a24059963c16ccc0063f"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.159-to-2.19.61.patch",
-   "name": "rafiq-2.19.159-to-2.19.61.patch",
-   "size": 1270558,
-   "sha256": "ee8fe638bca9d51519b96e4c1065b1596f069f85658eef2925fc70c29d6a7540"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.159-to-2.19.62.patch",
+   "name": "rafiq-2.19.159-to-2.19.62.patch",
+   "size": 1171838,
+   "sha256": "26ae3944605e150d000ca555c232f97edee36e87553262e3222ecce7eb2de350"
   },
   {
    "method": "instinct-patch-1",
@@ -44,13 +44,28 @@
     "sha256": "a5ec5e7764ce61852fdb8e3cd2d6bccf25ff2557b3a9a3b7ab46c1351f815081"
    },
    "to": {
+    "code": 162,
+    "sha256": "1abbbd255c50506fc0b8cc6c42ec5564f1c6a5c61bf7a24059963c16ccc0063f"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.160-to-2.19.62.patch",
+   "name": "rafiq-2.19.160-to-2.19.62.patch",
+   "size": 1168459,
+   "sha256": "6d7bfb99b7baaf70f2644da473cf18d80a4a0890938ad52a181e47f4e348f905"
+  },
+  {
+   "method": "instinct-patch-1",
+   "from": {
     "code": 161,
     "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.160-to-2.19.61.patch",
-   "name": "rafiq-2.19.160-to-2.19.61.patch",
-   "size": 1060245,
-   "sha256": "6a2ba52d7a8974a499611da965b593c8a97bdb177f7aba660400aad18c7ebbfb"
+   "to": {
+    "code": 162,
+    "sha256": "1abbbd255c50506fc0b8cc6c42ec5564f1c6a5c61bf7a24059963c16ccc0063f"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.161-to-2.19.62.patch",
+   "name": "rafiq-2.19.161-to-2.19.62.patch",
+   "size": 1230519,
+   "sha256": "5cf61532b8c493652b024a4d26e6463e0969f4e14ae5f9b4fac31b8d0db30c70"
   }
  ]
 }
