@@ -1,11 +1,11 @@
 {
- "code": 160,
- "version": "2.19.60",
+ "code": 161,
+ "version": "2.19.61",
  "package": "com.alawadi.dalilmisr",
- "size": 15048500,
- "sha256": "a5ec5e7764ce61852fdb8e3cd2d6bccf25ff2557b3a9a3b7ab46c1351f815081",
- "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.60.apk",
- "notes": "• إصلاح عيب حقيقي كان بيمنع فحص التحديث من جوه البرنامج: التطبيق كان بيقرا أول ٤٠٠٠ حرف بس من ملف التحديث، والملف كبر عن كده، فكان بيوصل مقطوع والتطبيق يقول «ملف التحديث مش سليم». دلوقتي بيقرا الملف كله.\n• وفحص التحديث مابقاش بيلمس الشبكة على خيط الشاشة، فالسبب اللي بيظهر عند الفشل بقى السبب الحقيقي.\n• مفيش أي تغيير تاني: الشكل والميزات زي 2.19.59.",
+ "size": 15052596,
+ "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c",
+ "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.61.apk",
+ "notes": "مسار التحديث اتصلّح من أصله: التطبيق بقى بيسلّم ملف التسطيب للمسطّب بمنح صريح للـURI، فدوسة «حدّث» بقت بتسطّب فعلًا حتى بعد تركيب نضيف بدل ما تقول خلص وتفضل على النسخة القديمة.\nقبل ما ينزّل أي حاجة بيتأكد إن أندرويد سامح له يثبّت تحديثات، ولو الإذن مقفول بيقولك ويفتحلك الإعدادات بالظبط وبيكمّل لوحده لما ترجع.\nبعد تسطيب ناجح شاشة التحديث بتقول إن التحديث تم، بدل رسالة قديمة «التسطيب ماتمّش».",
  "patches": [
   {
    "method": "instinct-patch-1",
@@ -14,13 +14,13 @@
     "sha256": "eaa8a20edde82229eeb2eb75d04570762d70105e833ac3c04965a8f9c0b6f2bd"
    },
    "to": {
-    "code": 160,
-    "sha256": "a5ec5e7764ce61852fdb8e3cd2d6bccf25ff2557b3a9a3b7ab46c1351f815081"
+    "code": 161,
+    "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.147-to-2.19.60.patch",
-   "name": "rafiq-2.19.147-to-2.19.60.patch",
-   "size": 1440635,
-   "sha256": "f59962425669af7db1ef0ef0b050a17b9ffa06a899b91751013894b0640c5326"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.147-to-2.19.61.patch",
+   "name": "rafiq-2.19.147-to-2.19.61.patch",
+   "size": 1391785,
+   "sha256": "b6669ec4517ed172ecfff400c39419001af07cfcecbb337fe387e419be56ac93"
   },
   {
    "method": "instinct-patch-1",
@@ -29,13 +29,28 @@
     "sha256": "a6770b882d17089198048ee1f248e8b04e24559cafbd251197fb62800a11cf5f"
    },
    "to": {
+    "code": 161,
+    "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.159-to-2.19.61.patch",
+   "name": "rafiq-2.19.159-to-2.19.61.patch",
+   "size": 1270558,
+   "sha256": "ee8fe638bca9d51519b96e4c1065b1596f069f85658eef2925fc70c29d6a7540"
+  },
+  {
+   "method": "instinct-patch-1",
+   "from": {
     "code": 160,
     "sha256": "a5ec5e7764ce61852fdb8e3cd2d6bccf25ff2557b3a9a3b7ab46c1351f815081"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.159-to-2.19.60.patch",
-   "name": "rafiq-2.19.159-to-2.19.60.patch",
-   "size": 763562,
-   "sha256": "0de2018ecd07b8a4f76be51d1074f0aca917e68d959a65361199d029501978b4"
+   "to": {
+    "code": 161,
+    "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.160-to-2.19.61.patch",
+   "name": "rafiq-2.19.160-to-2.19.61.patch",
+   "size": 1060245,
+   "sha256": "6a2ba52d7a8974a499611da965b593c8a97bdb177f7aba660400aad18c7ebbfb"
   }
  ]
 }
