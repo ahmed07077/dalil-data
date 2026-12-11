@@ -1,100 +1,25 @@
 {
- "code": 166,
- "version": "2.19.66",
+ "code": 167,
+ "version": "2.19.67",
  "package": "com.alawadi.dalilmisr",
- "size": 15060788,
- "sha256": "ddbd39c6de2b74b0fe402db1974feac2faa6c84ed1b540739fd623afa50a89ff",
- "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.66.apk",
- "notes": "الأقسام اتظبطت: مفيش صف بيفضل فيه مربّع لوحده، وشبكة أقسام الرئيسية بقت ٣ في الصف بدل ٥ فالأسماء الطويلة بتتكتب كاملة. ومقاس أيقونة واحد في التطبيق (٢٠) وشارة واحدة (٤٠)، وأربع أيقونات كان طرفها بيتقص بقت مرسومة جوه المربّع، والتوبيبات بمقاس واحد ولون واحد.",
+ "size": 15064884,
+ "sha256": "345c5022f761bac636257930acd2e420de0300a2a66cdcbc460a544e5059b097",
+ "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.67.apk",
+ "notes": "",
  "patches": [
   {
    "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.147-to-2.19.66.patch",
-   "sha256": "6eccfa10759f6f3e1fc7d9ef1ce57f583cae6e70653ac4e7b01c7c6dcd4c1d4a",
-   "size": 1424398,
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.166-to-2.19.67.patch",
+   "sha256": "98ba1b740f510b91daad5d77f2ad008ee1474cf8517df1e994262239fb4350fa",
+   "size": 1272649,
    "from": {
-    "version": "2.19.147",
-    "code": 147,
-    "sha256": "eaa8a20edde82229eeb2eb75d04570762d70105e833ac3c04965a8f9c0b6f2bd"
-   },
-   "to": {
+    "version": "2.19.66",
     "code": 166,
     "sha256": "ddbd39c6de2b74b0fe402db1974feac2faa6c84ed1b540739fd623afa50a89ff"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.159-to-2.19.66.patch",
-   "sha256": "875a73e63aaf8f16e5d9fda92fc98b961c7dab3ddc97954bd474ed12601b0584",
-   "size": 1211592,
-   "from": {
-    "version": "2.19.159",
-    "code": 159,
-    "sha256": "a6770b882d17089198048ee1f248e8b04e24559cafbd251197fb62800a11cf5f"
    },
    "to": {
-    "code": 166,
-    "sha256": "ddbd39c6de2b74b0fe402db1974feac2faa6c84ed1b540739fd623afa50a89ff"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.160-to-2.19.66.patch",
-   "sha256": "3c6498ab806a8d55f1a1b979e234c58d7123d96e07dec9ee716088246f453dbf",
-   "size": 1258278,
-   "from": {
-    "version": "2.19.160",
-    "code": 160,
-    "sha256": "a5ec5e7764ce61852fdb8e3cd2d6bccf25ff2557b3a9a3b7ab46c1351f815081"
-   },
-   "to": {
-    "code": 166,
-    "sha256": "ddbd39c6de2b74b0fe402db1974feac2faa6c84ed1b540739fd623afa50a89ff"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.161-to-2.19.66.patch",
-   "sha256": "483810e206699e1a44ff4fce09303e4ac4c94dcbcb4ad29a39ee9ac1a7f764a9",
-   "size": 1321679,
-   "from": {
-    "version": "2.19.161",
-    "code": 161,
-    "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c"
-   },
-   "to": {
-    "code": 166,
-    "sha256": "ddbd39c6de2b74b0fe402db1974feac2faa6c84ed1b540739fd623afa50a89ff"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.162-to-2.19.66.patch",
-   "sha256": "93ef3e602e3cc37e6193bbea0fff664914425449fa2b56594df6cd937178aa49",
-   "size": 622540,
-   "from": {
-    "version": "2.19.162",
-    "code": 162,
-    "sha256": "1abbbd255c50506fc0b8cc6c42ec5564f1c6a5c61bf7a24059963c16ccc0063f"
-   },
-   "to": {
-    "code": 166,
-    "sha256": "ddbd39c6de2b74b0fe402db1974feac2faa6c84ed1b540739fd623afa50a89ff"
-   }
-  },
-  {
-   "method": "instinct-patch-1",
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.165-to-2.19.66.patch",
-   "sha256": "a233317e206a1ba9a30262049a7ed1cab77ad2b31f6b72a7cd065df1c466a224",
-   "size": 310529,
-   "from": {
-    "version": "2.19.165",
-    "code": 165,
-    "sha256": "75cb44ba90a9e0a2da266fa31caa9b0f24fe34c55fdd784b3e80f26e6286c0c9"
-   },
-   "to": {
-    "code": 166,
-    "sha256": "ddbd39c6de2b74b0fe402db1974feac2faa6c84ed1b540739fd623afa50a89ff"
+    "code": 167,
+    "sha256": "345c5022f761bac636257930acd2e420de0300a2a66cdcbc460a544e5059b097"
    }
   }
  ]
