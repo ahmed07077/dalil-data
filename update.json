@@ -4,7 +4,7 @@
  "package": "com.alawadi.dalilmisr",
  "size": 15068980,
  "sha256": "c4e6ff6ea28bbed9d5bc3511e15fae6c71e0c2d30de20a3a5f8bbc320ed8dab1",
- "apk": "https://github.com/ahmed07077/dalil-data/releases/download/v2.19.78/rafiq-2.19.78-26398660.apk",
+ "apk": "https://github.com/ahmed07077/dalil-data/releases/download/v2.19.78/rafiq-2.19.78.apk",
  "notes": "• شاشة «المزيد»: الأيقونات كبرت والشاشة بقت مليانة، والصفوف بقت متناسقة، وسطر «الإصدار 2.19.78 (178)» بقى كامل وباين. مفيش أي تغيير في أي شاشة تانية.",
  "patches": [
   {
@@ -17,8 +17,8 @@
     "code": 178,
     "sha256": "c4e6ff6ea28bbed9d5bc3511e15fae6c71e0c2d30de20a3a5f8bbc320ed8dab1"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/v2.19.78/rafiq-2.19.70-to-2.19.78-54d0373b.patch",
-   "name": "rafiq-2.19.70-to-2.19.78-54d0373b.patch",
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/v2.19.78/rafiq-2.19.70-to-2.19.78.patch",
+   "name": "rafiq-2.19.70-to-2.19.78.patch",
    "size": 1200166,
    "sha256": "dd6e2fd6045172dc5655c70652fbfbf89a7a2d72f416627f08876902fdd64178"
   },
@@ -32,8 +32,8 @@
     "code": 178,
     "sha256": "c4e6ff6ea28bbed9d5bc3511e15fae6c71e0c2d30de20a3a5f8bbc320ed8dab1"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/v2.19.78/rafiq-2.19.76-to-2.19.78-b037f2b6.patch",
-   "name": "rafiq-2.19.76-to-2.19.78-b037f2b6.patch",
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/v2.19.78/rafiq-2.19.76-to-2.19.78.patch",
+   "name": "rafiq-2.19.76-to-2.19.78.patch",
    "size": 504536,
    "sha256": "32b5662ca954f37d10e4cb90f7edfb2084568206a72d89fe5c536f140640c8ef"
   }
