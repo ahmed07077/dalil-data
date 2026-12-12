@@ -1,11 +1,11 @@
 {
- "code": 170,
- "version": "2.19.70",
+ "code": 174,
+ "version": "2.19.74",
  "package": "com.alawadi.dalilmisr",
- "size": 15060788,
- "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8",
- "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.70.apk",
- "notes": "• تبويب الأدوات رجع يعرض الـ١٤ أداة كلهم في مجموعاتهم التلاتة.\n• بنفس الترتيب: معلومات وحاسبات · الشبكة والملفات · ترفيه.\n• الشبكة لسه مضغوطة وبدون أي تمرير في كل التبويبات.",
+ "size": 15064884,
+ "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b",
+ "apk": "https://github.com/ahmed07077/dalil-data/releases/download/index/r174A.apk",
+ "notes": "• أرقام الاستهلاك بقت أول حاجة في شاشة الشبكة، وبتتقرا من أندرويد من جديد كل مرة الشاشة تفتح.\n• الوحدات بقت تتقري طبيعي: «١٧٣ كيلو» و«٠ بايت» بدل «٠٫٢ ميجا» والشرطة.",
  "patches": [
   {
    "method": "instinct-patch-1",
@@ -14,13 +14,13 @@
     "sha256": "eaa8a20edde82229eeb2eb75d04570762d70105e833ac3c04965a8f9c0b6f2bd"
    },
    "to": {
-    "code": 170,
-    "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8"
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.47-to-2.19.70.patch",
-   "name": "rafiq-2.19.47-to-2.19.70.patch",
-   "size": 1439306,
-   "sha256": "a32b047a913677ab768284eff0e27caf96ca728794598664cf8b91d7d9b115b9"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.47-to-2.19.74.patch",
+   "name": "rafiq-2.19.47-to-2.19.74.patch",
+   "size": 1417131,
+   "sha256": "a6646f04b1f487df2227af1b8dc4fe9aa87cd7476d29328bcdb2f803e52431b4"
   },
   {
    "method": "instinct-patch-1",
@@ -29,13 +29,13 @@
     "sha256": "a6770b882d17089198048ee1f248e8b04e24559cafbd251197fb62800a11cf5f"
    },
    "to": {
-    "code": 170,
-    "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8"
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.59-to-2.19.70.patch",
-   "name": "rafiq-2.19.59-to-2.19.70.patch",
-   "size": 1469382,
-   "sha256": "a4f60bae62c2a6890b3162abab9b326ec2cf40fccc3dca210302b4b11fea8167"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.59-to-2.19.74.patch",
+   "name": "rafiq-2.19.59-to-2.19.74.patch",
+   "size": 1400068,
+   "sha256": "2ba6a84867d95c906af304f7b80a06d146b013f34804e77d666d3e546dde342a"
   },
   {
    "method": "instinct-patch-1",
@@ -44,13 +44,13 @@
     "sha256": "a5ec5e7764ce61852fdb8e3cd2d6bccf25ff2557b3a9a3b7ab46c1351f815081"
    },
    "to": {
-    "code": 170,
-    "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8"
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.60-to-2.19.70.patch",
-   "name": "rafiq-2.19.60-to-2.19.70.patch",
-   "size": 1228576,
-   "sha256": "25ff4a3acbc32a19a992e480d352fa01d834f5da5f793d93d3164d647973a9fc"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.60-to-2.19.74.patch",
+   "name": "rafiq-2.19.60-to-2.19.74.patch",
+   "size": 1380797,
+   "sha256": "969dc251f8865224ccb102a11aadb3df38a246c112e0b95b3f94be883cb83ee9"
   },
   {
    "method": "instinct-patch-1",
@@ -59,13 +59,13 @@
     "sha256": "7629ed60049ea16afc70497f30ebee377c3f0ced44627f69f6905ce1713f255c"
    },
    "to": {
-    "code": 170,
-    "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8"
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.61-to-2.19.70.patch",
-   "name": "rafiq-2.19.61-to-2.19.70.patch",
-   "size": 1344799,
-   "sha256": "605ac7d04534c0816990f0f6983c72effdd4f4eb6665cac4f16d7b5352532d36"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.61-to-2.19.74.patch",
+   "name": "rafiq-2.19.61-to-2.19.74.patch",
+   "size": 1277231,
+   "sha256": "e88e3ae356705395b34311d8c97d79d51e2934caf6da139626f7b9f84a6a6f00"
   },
   {
    "method": "instinct-patch-1",
@@ -74,13 +74,13 @@
     "sha256": "1abbbd255c50506fc0b8cc6c42ec5564f1c6a5c61bf7a24059963c16ccc0063f"
    },
    "to": {
-    "code": 170,
-    "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8"
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.62-to-2.19.70.patch",
-   "name": "rafiq-2.19.62-to-2.19.70.patch",
-   "size": 1238162,
-   "sha256": "047ee2102f36a03b17d3ae86f48a8dd91b08909b8a9f369e85e65e37777d173d"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.62-to-2.19.74.patch",
+   "name": "rafiq-2.19.62-to-2.19.74.patch",
+   "size": 1191604,
+   "sha256": "1027affd93134393d56e1e450e0b5da6b3be162de421dd6849ac1181c9e2b78b"
   },
   {
    "method": "instinct-patch-1",
@@ -89,13 +89,13 @@
     "sha256": "75cb44ba90a9e0a2da266fa31caa9b0f24fe34c55fdd784b3e80f26e6286c0c9"
    },
    "to": {
-    "code": 170,
-    "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8"
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.65-to-2.19.70.patch",
-   "name": "rafiq-2.19.65-to-2.19.70.patch",
-   "size": 1218510,
-   "sha256": "288a7b2085f0bec06005ec92396adce4c0ff43b9ae79d9bb39b323c7828fe4df"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.65-to-2.19.74.patch",
+   "name": "rafiq-2.19.65-to-2.19.74.patch",
+   "size": 1156857,
+   "sha256": "fdf27362afb6265aef8005e481dd5f9e661d293123783559f520ef8a72ee03b6"
   },
   {
    "method": "instinct-patch-1",
@@ -104,13 +104,13 @@
     "sha256": "ddbd39c6de2b74b0fe402db1974feac2faa6c84ed1b540739fd623afa50a89ff"
    },
    "to": {
-    "code": 170,
-    "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8"
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.66-to-2.19.70.patch",
-   "name": "rafiq-2.19.66-to-2.19.70.patch",
-   "size": 1220499,
-   "sha256": "d9e1b89831610540165945f7704cdb71f4ca2bcef4ab0b01ea1bf6007be6cbb2"
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.66-to-2.19.74.patch",
+   "name": "rafiq-2.19.66-to-2.19.74.patch",
+   "size": 1236294,
+   "sha256": "2810e340069704e8db766c9d4805012cda1b0c0e70f626f0bf13f7eb73eb591d"
   },
   {
    "method": "instinct-patch-1",
@@ -119,13 +119,73 @@
     "sha256": "345c5022f761bac636257930acd2e420de0300a2a66cdcbc460a544e5059b097"
    },
    "to": {
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.67-to-2.19.74.patch",
+   "name": "rafiq-2.19.67-to-2.19.74.patch",
+   "size": 1249556,
+   "sha256": "f2de4f728676b8f09018cca2be638e6212ba0307b451bd4a0b408cdd308ce9a7"
+  },
+  {
+   "method": "instinct-patch-1",
+   "from": {
     "code": 170,
     "sha256": "5ba52acce909ca2dee32a55bfaeaee4edc9ecb8f118bba6c12cfee93aaeea0c8"
    },
-   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.67-to-2.19.70.patch",
-   "name": "rafiq-2.19.67-to-2.19.70.patch",
-   "size": 1076961,
-   "sha256": "4eaf75214418e6b4114973f4db9c455158ddb57ba861dac84501d63d9028b30c"
+   "to": {
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.70-to-2.19.74.patch",
+   "name": "rafiq-2.19.70-to-2.19.74.patch",
+   "size": 1202219,
+   "sha256": "523ea0c5d4610bc6ba4c47c5c23e6751acc22bcae2734780945fddd670b226ba"
+  },
+  {
+   "method": "instinct-patch-1",
+   "from": {
+    "code": 171,
+    "sha256": "bb1f3e58f9042c29d5e452c7af6c5741f630d2d0bbf6dcaf2dc2960945f837a2"
+   },
+   "to": {
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.71-to-2.19.74.patch",
+   "name": "rafiq-2.19.71-to-2.19.74.patch",
+   "size": 1372444,
+   "sha256": "9173843dbe59c5214fce604c173eae58aa3bb062255d9ac942f65cb48467df9f"
+  },
+  {
+   "method": "instinct-patch-1",
+   "from": {
+    "code": 172,
+    "sha256": "9bf9a2693317b296742f3ec72d81daa21f2910aa1cd617d24c9fdd3941060bd2"
+   },
+   "to": {
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.72-to-2.19.74.patch",
+   "name": "rafiq-2.19.72-to-2.19.74.patch",
+   "size": 1002786,
+   "sha256": "f96a284add85e2ff7e18ac7ddee5804762b8e4d314c5eb405541fa981777694b"
+  },
+  {
+   "method": "instinct-patch-1",
+   "from": {
+    "code": 173,
+    "sha256": "a625ab5258b63b21b4104e76bb78ece2f910c4af735ea9927906656aba873847"
+   },
+   "to": {
+    "code": 174,
+    "sha256": "0171d9a1789dbc040930d74d60a701e2fe64c9ce5ec1266cb3b6d2352938e46b"
+   },
+   "file": "https://github.com/ahmed07077/dalil-data/releases/download/index/rafiq-2.19.73-to-2.19.74.patch",
+   "name": "rafiq-2.19.73-to-2.19.74.patch",
+   "size": 1051951,
+   "sha256": "31e036b1f9d2307929d488046ef8c3fb8dab7292e3b1f4664938cc1ca02f20dd"
   }
  ]
 }
